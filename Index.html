@@ -1,0 +1,2687 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANGO Elite Soccer Athletes</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/Style.css">
+
+</head>
+
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="mob-link">Sobre Nós</a>
+  <a href="#leadership" class="mob-link">Liderança</a>
+  <a href="#athletes" class="mob-link">Atletas</a>
+  <a href="#services" class="mob-link">Serviços</a>
+  <a href="javascript:void(0)" class="mob-link" onclick="openBusinessProfile();document.getElementById('hamburger').classList.remove('open');document.getElementById('mobileMenu').classList.remove('open')" style="color:var(--orange)">Perfil de Negócio</a>
+  <a href="#news" class="mob-link">Notícias</a>
+ <!-- <a href="#testimonials" class="mob-link">Depoimentos</a> -->
+  <a href="#contacts" class="mob-link">Contactos</a>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo-wrap">
+    <span class="nav-logo-main">ANGO <span>ELITE</span> SOCCER</span>
+    <span class="nav-logo-sub">Exclusive Player Agency</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about" style="color:var(--orange)" data-i18n="nav.about">Sobre Nós</a></li>
+    <li><a href="#leadership" data-i18n="nav.leadership">Liderança</a></li>
+    <li><a href="#athletes" data-i18n="nav.athletes">Jogadores</a></li>
+    <li><a href="#services" data-i18n="nav.services">Serviços</a></li>
+    <li><a href="javascript:void(0)" onclick="openBusinessProfile()" data-i18n="nav.business">Perfil de Negócio</a></li>
+    <li><a href="#news" data-i18n="nav.news">Notícias</a></li>
+    <li><a href="#contacts" data-i18n="nav.contacts">Contactos</a></li>
+  </ul>
+
+  <!-- Selector de Idiomas -->
+  <div class="lang-selector" id="langSelector">
+    <button class="lang-btn" onclick="toggleLang()" id="langBtn">
+      <span class="lang-flag" id="langFlag">🇦🇴</span>
+      <span id="langCurrent">PT</span>
+      <span class="lang-arrow">▼</span>
+    </button>
+    <div class="lang-dropdown" id="langDropdown">
+      <div class="lang-option active" onclick="setLang('pt')">
+        <span class="flag">🇦🇴</span> Português
+      </div>
+      <div class="lang-option" onclick="setLang('en')">
+        <span class="flag">🇬🇧</span> English
+      </div>
+      <div class="lang-option" onclick="setLang('es')">
+        <span class="flag">🇪🇸</span> Español
+      </div>
+      <div class="lang-option" onclick="setLang('fr')">
+        <span class="flag">🇫🇷</span> Français
+      </div>
+    </div>
+  </div>
+
+  <a href="#contacts" class="nav-cta" data-i18n="nav.cta">Falar Connosco</a>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO CAROUSEL -->
+<section id="hero">
+
+  <!-- ① BACKGROUND IMAGES — crossfade independently -->
+  <div class="hero-bg-layer">
+    <div class="hero-bg-item active"
+         style="background-image:url('https://d2xsxph8kpxj0f.cloudfront.net/310519663627367420/YtrcAFqbfExx6zMCFcmL5X/hero-soccer-athlete-7D8Yg6RibcQSx9JtXsZbT8.webp')"></div>
+    <div class="hero-bg-item"
+         style="background-image:url('https://d2xsxph8kpxj0f.cloudfront.net/310519663627367420/YtrcAFqbfExx6zMCFcmL5X/soccer-field-aerial-ac2fb24efqshjyrcSQ8GL7.webp')"></div>
+    <div class="hero-bg-item"
+         style="background-image:url('https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=1920&q=80')"></div>
+    <div class="hero-bg-item"
+         style="background-image:url('https://d2xsxph8kpxj0f.cloudfront.net/310519663627367420/YtrcAFqbfExx6zMCFcmL5X/athletes-team-silhouette-6Ja7hoZYXaanHsGxg5iJAC.webp')"></div>
+  </div>
+
+  <!-- ② PERMANENT OVERLAYS -->
+  <div class="hero-overlay"></div>
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow"></div>
+
+  <!-- ③ CONTENT SLIDES — text animates in/out -->
+  <div class="hero-slides">
+
+    <!-- SLIDE 1 · Identidade -->
+    <div class="hero-slide active">
+      <div class="hero-badge"><span class="hero-badge-dot"></span><span data-i18n="hero.badge1">Agência Certificada FAF · Desde 2017</span></div>
+      <h1 class="hero-title">ANGO<br><span class="orange">ELITE</span><br>SOCCER</h1>
+      <p class="hero-sub" data-i18n="hero.sub1">A agência angolana líder em gestão de carreiras de futebolistas e intermediação de transferências nacionais e internacionais.</p>
+      <div class="hero-btns">
+        <a href="#athletes" class="btn-primary" data-i18n="hero.btn1a">⚽ Ver Jogadores</a>
+        <a href="#about" class="btn-secondary" data-i18n="hero.btn1b">Sobre a Agência →</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hero-stat-num">2017</div><div class="hero-stat-label" data-i18n="hero.stat1a">Fundação</div></div>
+        <div><div class="hero-stat-num">N.º1</div><div class="hero-stat-label" data-i18n="hero.stat1b">Em Angola</div></div>
+        <div><div class="hero-stat-num">FAF</div><div class="hero-stat-label" data-i18n="hero.stat1c">Licenciado</div></div>
+      </div>
+    </div>
+
+    <!-- SLIDE 2 · Transferências -->
+    <div class="hero-slide">
+      <div class="hero-badge"><span class="hero-badge-dot"></span><span data-i18n="hero.badge2">Líderes em Transferências · Angola</span></div>
+      <h1 class="hero-title"><span data-i18n="hero.title2a">+120</span><br><span class="orange" data-i18n="hero.title2b">TRANSFERÊNCIAS</span><br><span data-i18n="hero.title2c">NACIONAIS</span></h1>
+      <p class="hero-sub" data-i18n="hero.sub2">Em 7 anos intermediámos mais de 120 transferências de Jogadores nacionais. Presença activa em 18 países, com rede consolidada na Europa, África e Médio Oriente.</p>
+      <div class="hero-btns">
+        <a href="#athletes" class="btn-primary" data-i18n="hero.btn2a">⚽ Os Nossos Jogadores</a>
+        <a href="#contacts" class="btn-secondary" data-i18n="hero.btn2b">Contactar →</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hero-stat-num">+120</div><div class="hero-stat-label" data-i18n="hero.stat2a">Transferências</div></div>
+        <div><div class="hero-stat-num">18</div><div class="hero-stat-label" data-i18n="hero.stat2b">Países</div></div>
+        <div><div class="hero-stat-num">+45</div><div class="hero-stat-label" data-i18n="hero.stat2c">Jogadores</div></div>
+      </div>
+    </div>
+
+    <!-- SLIDE 3 · Licenciamento FAF -->
+    <div class="hero-slide">
+      <div class="hero-badge"><span class="hero-badge-dot"></span><span data-i18n="hero.badge3">Comunicado N.º 050/FAF · Dez 2018</span></div>
+      <h1 class="hero-title"><span data-i18n="hero.title3a">LEGAL.</span><br><span class="orange" data-i18n="hero.title3b">REGU</span><br><span data-i18n="hero.title3c">LADO.</span></h1>
+      <p class="hero-sub" data-i18n="hero.sub3">Intermediário oficialmente licenciado pela Federação Angolana de Futebol. Todas as nossas operações cumprem os regulamentos da FIFA e da FAF — protegendo atletas, clubes e famílias.</p>
+      <div class="hero-btns">
+        <a href="#licensing" class="btn-primary" data-i18n="hero.btn3a">🏆 Ver Licenciamento</a>
+        <a href="#services" class="btn-secondary" data-i18n="hero.btn3b">Os Nossos Serviços →</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hero-stat-num">FAF</div><div class="hero-stat-label" data-i18n="hero.stat3a">Licenciado</div></div>
+        <div><div class="hero-stat-num">FIFA</div><div class="hero-stat-label" data-i18n="hero.stat3b">Regulado</div></div>
+        <div><div class="hero-stat-num">100%</div><div class="hero-stat-label" data-i18n="hero.stat3c">Legal</div></div>
+      </div>
+    </div>
+
+    <!-- SLIDE 4 · Talentos -->
+    <div class="hero-slide">
+      <div class="hero-badge"><span class="hero-badge-dot"></span><span data-i18n="hero.badge4">Talentos Angolanos · Mundo</span></div>
+      <h1 class="hero-title"><span data-i18n="hero.title4a">DO</span><br><span class="orange" data-i18n="hero.title4b">GIRASSOL</span><br><span data-i18n="hero.title4c">AO MUNDO</span></h1>
+      <p class="hero-sub" data-i18n="hero.sub4">Descobrimos, desenvolvemos e projectamos os melhores talentos do futebol angolano no panorama internacional. O próximo grande nome pode vir de Angola — e nós encontramo-lo.</p>
+      <div class="hero-btns">
+        <a href="#athletes" class="btn-primary" data-i18n="hero.btn4a">🔍 Ver Talentos</a>
+        <a href="#contacts" class="btn-secondary" data-i18n="hero.btn4b">Representação →</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hero-stat-num">45+</div><div class="hero-stat-label" data-i18n="hero.stat4a">Representados</div></div>
+        <div><div class="hero-stat-num">7+</div><div class="hero-stat-label" data-i18n="hero.stat4b">Anos</div></div>
+        <div><div class="hero-stat-num">🌍</div><div class="hero-stat-label" data-i18n="hero.stat4c">Internacional</div></div>
+      </div>
+    </div>
+
+  </div><!-- /hero-slides -->
+
+  <!-- ④ CONTROLS -->
+  <button class="hero-nav-btn hero-nav-prev" id="heroPrev" aria-label="Anterior">‹</button>
+  <button class="hero-nav-btn hero-nav-next" id="heroNext" aria-label="Seguinte">›</button>
+  <div class="hero-dots"    id="heroDots"></div>
+  <div class="hero-counter" id="heroCounter"></div>
+  <div class="hero-progress" id="heroProgress"></div>
+  <a href="#partners" class="hero-scroll-hint">
+    <span data-i18n="hero.scroll">Scroll</span>
+    <div class="hero-scroll-line"></div>
+  </a>
+
+</section>
+
+<!-- PARTNERS -->
+<div id="partners">
+  <div class="partners-track" id="partnersTrack"></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-visual reveal">
+    <div class="about-field">
+      <div class="about-photo"></div>
+      <img src="image/Logo.jpeg" 1604 alt="Ango Elite Soccer Logo" class= "about-logo-img">
+    </div>
+
+    <div class="about-badge-float">
+      <div class="big">7+</div>
+      <div class="small" data-i18n="about.badge.small">Anos de<br>Excelência</div>
+    </div>
+  </div>
+  <div class="about-text">
+    <p class="section-label reveal" data-i18n="about.label">Sobre a Agência</p>
+    <h2 class="section-title reveal reveal-d1" data-i18n="about.title">A Referência do Futebol Angolano</h2>
+    <div class="orange-line reveal reveal-d2"></div>
+    <p class="reveal reveal-d2" data-i18n="about.p1">A <strong>Ango Elite Soccer Athletes</strong> é uma empresa de direito angolano fundada a 18 de Maio de 2017, com sede em Talatona, Luanda. Sob a liderança do CEO <strong>Gésio Rodrigues</strong>, tornou-se a maior agência de intermediação desportiva e gestão de carreiras de futebolistas de Angola.</p>
+    <p class="reveal reveal-d3" data-i18n="about.p2">Reconhecida como a empresa que mais transferências intermediou no futebol angolano, actuamos com total conformidade legal, sendo licenciados pela Federação Angolana de Futebol (FAF) desde Dezembro de 2018.</p>
+    <div class="about-features">
+      <div class="about-feat reveal reveal-d2"><span class="about-feat-icon">⚡</span><span class="about-feat-text" data-i18n="about.feat1">Líder em volume de transferências em Angola</span></div>
+      <div class="about-feat reveal reveal-d3"><span class="about-feat-icon">🏆</span><span class="about-feat-text" data-i18n="about.feat2">Intermediário oficialmente licenciado pela FAF</span></div>
+      <div class="about-feat reveal reveal-d4"><span class="about-feat-icon">🌍</span><span class="about-feat-text" data-i18n="about.feat3">Presença nos mercados nacional e internacional</span></div>
+      <div class="about-feat reveal reveal-d5"><span class="about-feat-icon">🔒</span><span class="about-feat-text" data-i18n="about.feat4">Actuação legal, transparente e regulada</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section id="leadership">
+  <div class="section-header">
+    <p class="section-label reveal" data-i18n="section.leadership.label">Liderança</p>
+    <h2 class="section-title reveal reveal-d1" data-i18n="section.leadership.title">Fundador e Parceiro Principal</h2>
+    <p class="reveal reveal-d2" data-i18n="section.leadership.sub">A visão e a parceria por detrás da maior agência de futebol angolana</p>
+  </div>
+
+  <!-- GÉSIO RODRIGUES — foto esquerda, info direita -->
+  <div class="ceo-full">
+    <div class="ceo-full-photo-wrap reveal">
+      <img class="ceo-full-img" src="image/Foto01.jpeg" alt="Gésio Rodrigues – Fundador & CEO">
+      <div class="ceo-full-frame"></div>
+      <div class="ceo-full-photo-badge">
+        <div class="big">2017</div>
+        <div class="small" data-i18n="ceo.badge.small">Fundação</div>
+      </div>
+    </div>
+    <div class="ceo-full-info">
+      <div class="ceo-full-eyebrow reveal" data-i18n="ceo.eyebrow">Fundador e CEO</div>
+      <h2 class="ceo-full-name reveal reveal-d1">Gésio Rodrigues</h2>
+      <div class="ceo-full-role reveal reveal-d1" data-i18n="ceo.role">Acionista Maioritário · Intermediário FAF Licenciado</div>
+      <div class="orange-line reveal reveal-d2"></div>
+      <p class="ceo-full-bio reveal reveal-d2" data-i18n="ceo.bio1">Fundador e acionista maioritário da <strong>Ango Elite Soccer Athletes</strong>, Gésio Rodrigues liderou a empresa desde a sua constituição a 18 de Maio de 2017. Sob a sua liderança, a agência transformou-se na maior referência do futebol angolano em intermediação de transferências, actuando com transparência e profissionalismo nos mercados nacional e internacional.</p>
+      <p class="ceo-full-bio reveal reveal-d3" data-i18n="ceo.bio2">A sua visão estratégica e rede de contactos internacionais posicionaram a agência como a entidade que mais transferências intermediou no futebol angolano, com presença confirmada nos mercados europeu e africano. Em Dezembro de 2018, obteve o licenciamento oficial da FAF — Comunicado N.º 050/FAF.</p>
+      <div class="ceo-full-facts reveal reveal-d3">
+        <div class="ceo-fact"><div class="ceo-fact-num">120+</div><div class="ceo-fact-lbl" data-i18n="ceo.fact1">Transferências Intermediadas</div></div>
+        <div class="ceo-fact"><div class="ceo-fact-num">N.º1</div><div class="ceo-fact-lbl" data-i18n="ceo.fact2">Agência em Angola</div></div>
+        <div class="ceo-fact"><div class="ceo-fact-num">18</div><div class="ceo-fact-lbl" data-i18n="ceo.fact3">Países Alcançados</div></div>
+        <div class="ceo-fact"><div class="ceo-fact-num">7+</div><div class="ceo-fact-lbl" data-i18n="ceo.fact4">Anos de Excelência</div></div>
+      </div>
+      <div class="ceo-full-tags reveal reveal-d4">
+        <span class="ceo-tag" data-i18n="ceo.tag1">Fundador</span>
+        <span class="ceo-tag" data-i18n="ceo.tag2">CEO</span>
+        <span class="ceo-tag" data-i18n="ceo.tag3">Agente FAF</span>
+        <span class="ceo-tag" data-i18n="ceo.tag4">Intermediário FIFA</span>
+        <span class="ceo-tag" data-i18n="ceo.tag5">NIF 5484067979</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEPARADOR -->
+  <div class="leadership-divider reveal">
+    <span class="leadership-divider-label" data-i18n="partner.divider">Parceiro Principal</span>
+  </div>
+
+  <!-- SHACHAR GREENBERG — info esquerda, foto direita -->
+  <div class="ceo-full reverse">
+    <div class="ceo-full-info">
+      <div class="ceo-full-eyebrow reveal" data-i18n="partner.eyebrow">Parceiro Estratégico Internacional</div>
+      <h2 class="ceo-full-name reveal reveal-d1">Shachar Greenberg</h2>
+      <div class="ceo-full-role reveal reveal-d1" data-i18n="partner.role">Agente FIFA Licenciado · SG Management International</div>
+      <div class="orange-line reveal reveal-d2"></div>
+      <p class="ceo-full-bio reveal reveal-d2" data-i18n="partner.bio1">Proprietário e Agente FIFA israelita, Shachar Greenberg é considerado um dos empresários mais influentes de Israel no futebol. Responsável pelas maiores transferências do mercado israelita para o exterior, lidera a <strong>SG Management International</strong>, uma multi-empresa com um portfólio de negócios de grande dimensão.</p>
+      <p class="ceo-full-bio reveal reveal-d3" data-i18n="partner.bio2">A sua parceria estratégica com a Ango Elite Soccer Athletes abre portas ao mercado europeu e médio-oriental, potenciando a internacionalização dos atletas angolanos ao mais alto nível competitivo mundial.</p>
+      <div class="ceo-full-facts reveal reveal-d3">
+        <div class="ceo-fact"><div class="ceo-fact-num">10+</div><div class="ceo-fact-lbl" data-i18n="partner.fact1">Anos de Experiência FIFA</div></div>
+        <div class="ceo-fact"><div class="ceo-fact-num">60+</div><div class="ceo-fact-lbl" data-i18n="partner.fact2">Transferências Coordenadas</div></div>
+        <div class="ceo-fact"><div class="ceo-fact-num">🇮🇱</div><div class="ceo-fact-lbl" data-i18n="partner.fact3">Israel</div></div>
+        <div class="ceo-fact"><div class="ceo-fact-num">Top</div><div class="ceo-fact-lbl" data-i18n="partner.fact4">Agente em Israel</div></div>
+      </div>
+      <div class="ceo-full-tags reveal reveal-d4">
+        <span class="ceo-tag" data-i18n="partner.tag1">Agente FIFA</span>
+        <span class="ceo-tag" data-i18n="partner.tag2">SG Management Int'l</span>
+        <span class="ceo-tag" data-i18n="partner.tag3">Mercado Israelita</span>
+        <span class="ceo-tag" data-i18n="partner.tag4">Parceiro Estratégico</span>
+      </div>
+    </div>
+    <div class="ceo-full-photo-wrap reveal">
+      <img class="ceo-full-img" src="image/Foto02.jpeg" alt="Shachar Greenberg – Agente FIFA & Parceiro Principal" style="object-position:center 20%">
+      <div class="ceo-full-frame"></div>
+      <div class="ceo-full-photo-badge">
+        <div class="big">FIFA</div>
+        <div class="small" data-i18n="partner.badge.small">Agente<br>Licenciado</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- MODAL DE CONTACTO -->
+<div class="contact-modal-overlay" id="contactModal">
+  <div class="contact-modal">
+    <div class="contact-modal-header">
+      <div class="contact-modal-title">Falar <span>Connosco</span></div>
+      <button class="contact-modal-close" onclick="closeContactModal()">✕</button>
+    </div>
+    <div class="contact-modal-body">
+      <p class="contact-modal-sub">Preencha o formulário e a nossa equipa responderá em menos de 24 horas.</p>
+      <form class="contact-form" onsubmit="handleContactModalSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label data-i18n="form.name">Nome Completo *</label>
+            <input type="text" id="cm-fname" placeholder="O seu nome" data-i18n-ph="form.ph.name" required>
+          </div>
+          <div class="form-group">
+            <label>Email *</label>
+            <input type="email" id="cm-femail" placeholder="O seu email" data-i18n-ph="form.ph.email" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label data-i18n="form.phone">Telefone / WhatsApp</label>
+          <div style="display:flex;gap:.5rem">
+      <select id="cm-ftel-code" style="width:110px;flex-shrink:0;background:var(--bg3);border:1px solid var(--border);color:var(--white);padding:.6rem .5rem;font-size:.78rem;border-radius:4px">
+              <option value="+244">🇦🇴 +244</option>
+              <option value="+351">🇵🇹 +351</option>
+              <option value="+34">🇪🇸 +34</option>
+              <option value="+33">🇫🇷 +33</option>
+              <option value="+44">🇬🇧 +44</option>
+              <option value="+1">🇺🇸 +1</option>
+              <option value="+55">🇧🇷 +55</option>
+              <option value="+27">🇿🇦 +27</option>
+              <option value="+258">🇲🇿 +258</option>
+              <option value="+245">🇬🇼 +245</option>
+              <option value="+239">🇸🇹 +239</option>
+              <option value="+238">🇨🇻 +238</option>
+              <option value="+972">🇮🇱 +972</option>
+              <option value="+49">🇩🇪 +49</option>
+              <option value="+39">🇮🇹 +39</option>
+              <option value="+234">🇳🇬 +234</option>
+              <option value="+254">🇰🇪 +254</option>
+              <option value="+212">🇲🇦 +212</option>
+              <option value="+971">🇦🇪 +971</option>
+            </select>
+            <input type="tel" id="cm-ftel" placeholder="900 000 000" style="flex:1">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Assunto *</label>
+          <select id="cm-fsubject" required>
+            <option value="" data-i18n="form.select">Seleccione o assunto</option>
+            <option data-i18n="form.s1">Representação de Atleta</option>
+            <option>Transferência / Negociação</option>
+            <option>Parceria Comercial</option>
+            <option>Descoberta de Talento</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Mensagem *</label>
+          <textarea id="cm-fmsg" placeholder="Descreva o que procura..." data-i18n-ph="form.ph.msg" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center">
+          Enviar Mensagem ⚡
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- TEAM PANEL -->
+<div id="team-panel">
+  <div class="team-panel-header">
+    <div class="team-panel-title">ANGO <span>ELITE</span> — Equipa de Direcção</div>
+    <button class="team-panel-close" onclick="closeTeamPanel()">✕</button>
+  </div>
+  <div class="team-panel-body">
+    <div class="team-panel-grid" id="teamPanelGrid"></div>
+  </div>
+</div>
+
+<!-- ATHLETES -->
+<section id="athletes">
+  <div class="section-header">
+    <p class="section-label reveal" data-i18n="section.athletes.label">Os Nossos Atletas</p>
+    <h2 class="section-title reveal reveal-d1" data-i18n="section.athletes.title">Jogadores Em Destaque</h2>
+    <p class="reveal reveal-d2" data-i18n="section.athletes.sub">Representamos os melhores talentos do futebol angolano</p>
+    <!-- Botão abre o Painel de Negócio — lista INDEPENDENTE dos Jogadores em Destaque -->
+    <button class="open-mgmt-btn reveal reveal-d3" onclick="openMgmt()" data-i18n="filter.viewAll" title="Abre o Painel de Negócio com todos os jogadores contratados e agenciados (lista separada dos Jogadores em Destaque)">⚙ Ver Todos Jogadores</button>
+  </div>
+  <div class="athletes-filters reveal">
+    <button class="filter-btn active" data-filter="all" data-i18n="filter.all">Todos</button>
+    <button class="filter-btn" data-filter="avancado" data-i18n="filter.forward">Avançados</button>
+    <button class="filter-btn" data-filter="medio" data-i18n="filter.mid">Médios</button>
+    <button class="filter-btn" data-filter="defesa" data-i18n="filter.def">Defesas</button>
+    <button class="filter-btn" data-filter="guarda-redes" data-i18n="filter.gk">Guarda-Redes</button>
+  </div>
+  <div class="athletes-grid" id="athletesGrid"></div>
+</section>
+
+<!-- STATS -->
+<section id="stats">
+  <div class="stat-box">
+    <div class="stat-box-num" data-target="26">0</div>
+    <div class="stat-box-label" data-i18n="stat.transfers">Transferências Intermediadas</div>
+  </div>
+  <div class="stat-box">
+    <div class="stat-box-num" data-target="31">0</div>
+    <div class="stat-box-label" data-i18n="stat.athletes">Atletas Agenciados</div>
+  </div>
+  <div class="stat-box">
+    <div class="stat-box-num" data-target="10">0</div>
+    <div class="stat-box-label" data-i18n="stat.countries">Países Alcançados</div>
+  </div>
+  <div class="stat-box">
+    <div class="stat-box-num" data-target="8">0</div>
+    <div class="stat-box-label" data-i18n="stat.years">Anos de Excelência</div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-header">
+    <p class="section-label reveal" data-i18n="section.services.label">O Que Fazemos</p>
+    <h2 class="section-title reveal reveal-d1" data-i18n="section.services.title">Nossos Serviços</h2>
+    <p class="reveal reveal-d2" data-i18n="section.services.sub">Soluções completas para gestão de carreiras desportivas</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-body">
+        <div class="service-num">01</div>
+        <div class="service-name" data-i18n="svc1.name">Gestão de Carreiras Desportivas de Jogadores</div>
+        <p class="service-desc" data-i18n="svc1.desc">Acompanhamento integral e personalizado da carreira de futebolistas profissionais, desde a negociação de contratos até ao planeamento estratégico de longo prazo.</p>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-d1">
+      <div class="service-body">
+        <div class="service-num">02</div>
+        <div class="service-name" data-i18n="svc2.name">Intermediação de Negócios de Futebol</div>
+        <p class="service-desc" data-i18n="svc2.desc">Negociação e facilitação de transferências nacionais e internacionais com total conformidade legal, transparência e profissionalismo.</p>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-d2">
+      <div class="service-body">
+        <div class="service-num">03</div>
+        <div class="service-name" data-i18n="svc3.name">Observação e Scouting</div>
+        <p class="service-desc" data-i18n="svc3.desc">Identificação e promoção de jovens promessas do futebol angolano, preparando-as com profissionalismo para o mercado profissional de topo.</p>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-d1">
+      <div class="service-body">
+        <div class="service-num">04</div>
+        <div class="service-name" data-i18n="svc4.name">Consultoria em Constituição de Sociedade Anónimas e Desportivas</div>
+        <p class="service-desc" data-i18n="svc4.desc">Apoio jurídico especializado em contratos desportivos, regulamentos FIFA, FAF e direito do trabalho desportivo em Angola e no estrangeiro.</p>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-d2">
+      <div class="service-body">
+        <div class="service-num">05</div>
+        <div class="service-name" data-i18n="svc5.name">Consultoria Desportiva</div>
+        <p class="service-desc" data-i18n="svc5.desc">Consultoria estratégica em patrocínios, parcerias comerciais, direitos de imagem e oportunidades de investimento no desporto angolano.</p>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-d3">
+      <div class="service-body">
+        <div class="service-num">06</div>
+        <div class="service-name" data-i18n="svc6.name">Representação Internacional</div>
+        <p class="service-desc" data-i18n="svc6.desc">Representação de atletas angolanos nos mercados europeu, africano e global, com uma rede de contactos sólida e consolidada nos maiores clubes do mundo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOAST CONTAINER -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- BUSINESS PROFILE PANEL -->
+<div id="biz-profile">
+  <div class="bp-header">
+    <div class="bp-header-left">
+      <div class="bp-logo">ANGO <span>ELITE</span> SOCCER</div>
+      <div class="bp-headline">📊 Perfil de Negócio — Jogadores Contratados &amp; Agenciados</div>
+    </div>
+    <button class="bp-close" onclick="closeBusinessProfile()">✕</button>
+  </div>
+  <!-- ── NOTA DE SEPARAÇÃO ── -->
+  <div style="background:rgba(255,106,0,.08);border-left:3px solid var(--orange);padding:.7rem 1.4rem;margin:.5rem 0 0;font-family:'Oswald',sans-serif;font-size:.72rem;letter-spacing:.06em;color:rgba(245,245,245,.75);display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;">
+    <span style="color:var(--orange);font-size:.9rem">ℹ</span>
+    <span>Este painel é <strong style="color:var(--white)">independente</strong> da secção pública de <strong style="color:var(--white)">Jogadores em Destaque</strong>. Para controlar quais jogadores aparecem nos destaques públicos, edite o campo <code style="background:rgba(0,0,0,.3);padding:.1rem .4rem;border-radius:2px;color:var(--orange)">featured: true / false</code> no array <code style="background:rgba(0,0,0,.3);padding:.1rem .4rem;border-radius:2px;color:var(--orange)">athletes</code> no código.</span>
+  </div>
+  <div class="bp-summary" id="bpSummary"></div>
+  <div class="bp-toolbar">
+    <input class="bp-search" id="bpSearch" type="text" placeholder="🔍  Pesquisar jogador, clube, país...">
+    <select class="bp-filter" id="bpPos">
+      <option value="">Todas as Posições</option>
+      <option value="avancado">Avançados</option>
+      <option value="medio">Médios</option>
+      <option value="defesa">Defesas</option>
+      <option value="guarda-redes">Guarda-Redes</option>
+    </select>
+    <select class="bp-filter" id="bpStatus">
+      <option value="">Todos os Estados</option>
+      <option value="active">Em Actividade</option>
+      <option value="completed">Concluído</option>
+      <option value="loan">Cedência</option>
+    </select>
+    <select class="bp-filter" id="bpSort">
+      <option value="year">Mais Recente</option>
+      <option value="name">Nome A–Z</option>
+      <option value="fee">Valor ↓</option>
+    </select>
+    
+    <button class="pmgmt-sort-btn" onclick="resetBpFilters()">↺ Limpar</button>
+
+    <div class="bp-view-btns">
+      <button class="bp-view-btn active" id="bpViewGrid" onclick="setBpView('grid')" title="Grid">⊞</button>
+      <button class="bp-view-btn" id="bpViewList" onclick="setBpView('list')" title="Lista">☰</button>
+    </div>
+    <span class="bp-count" id="bpCount">12 jogadores</span>
+  </div>
+  <div class="bp-body">
+    <div id="bpContainer"></div>
+  </div>
+</div>
+
+<!-- BUSINESS PROFILE DETAIL MODAL -->
+<div class="bp-detail-overlay" id="bpDetailOverlay">
+  <div class="bp-detail" id="bpDetailContent">
+    <button class="bp-detail-close" onclick="closeBpDetail()">✕</button>
+
+    <!-- Banner: foto + info principal -->
+    <div class="bp-detail-banner">
+      <div class="bp-detail-photo"><img id="bpDetailImg" src="" alt=""></div>
+      <div class="bp-detail-info">
+        <div class="bp-detail-status-row" id="bpDetailStatusRow"></div>
+        <div class="bp-detail-name"  id="bpDetailName"></div>
+        <div class="bp-detail-pos"   id="bpDetailPos"></div>
+        <div class="bp-detail-transfer-box" id="bpDetailTransfer"></div>
+      </div>
+    </div>
+
+    <!-- Tabs de navegação -->
+    <div class="bp-tabs" id="bpTabs">
+      <button class="bp-tab active" onclick="switchBpTab('perfil')">⚽ Perfil</button>
+      <button class="bp-tab" onclick="switchBpTab('stats')">📊 Estatísticas</button>
+      <button class="bp-tab" onclick="switchBpTab('historial')">📋 Historial</button>
+      <button class="bp-tab" onclick="switchBpTab('galeria')">📷 Galeria</button>
+      <button class="bp-tab" onclick="switchBpTab('videos')">▶ Vídeos</button>
+    </div>
+
+    <!-- TAB: PERFIL -->
+    <div class="bp-tab-content active" id="bpTab-perfil">
+      <div class="bp-detail-section">
+        <h4>Atributos Técnicos</h4>
+        <div id="bpDetailAttrs"></div>
+      </div>
+      <button class="bp-detail-contact-btn" id="bpDetailContactBtn">⚡ Contactar Sobre Este Jogador</button>
+    </div>
+
+    <!-- TAB: ESTATÍSTICAS -->
+    <div class="bp-tab-content" id="bpTab-stats">
+      <div class="bp-detail-section">
+        <h4>Estatísticas de Carreira</h4>
+        <div class="bp-stats-grid" id="bpDetailStats"></div>
+      </div>
+      <div class="bp-detail-section">
+        <h4>Desempenho por Época</h4>
+        <div id="bpDetailSeasonStats"></div>
+      </div>
+    </div>
+
+    <!-- TAB: HISTORIAL -->
+    <div class="bp-tab-content" id="bpTab-historial">
+      <div class="bp-detail-section">
+        <h4>Historial na Agência</h4>
+        <div class="bp-detail-timeline" id="bpDetailTimeline"></div>
+      </div>
+    </div>
+
+    <!-- TAB: GALERIA -->
+    <div class="bp-tab-content" id="bpTab-galeria">
+      <div class="bp-detail-section">
+        <h4>Galeria de Fotografias</h4>
+        <div class="bp-gallery" id="bpDetailGallery"></div>
+      </div>
+    </div>
+
+    <!-- TAB: VÍDEOS -->
+    <div class="bp-tab-content" id="bpTab-videos">
+      <div class="bp-detail-section">
+        <h4>Vídeos no YouTube</h4>
+        <div class="bp-videos" id="bpDetailVideos"></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- LIGHTBOX GALERIA -->
+<div class="bp-lightbox" id="bpLightbox" onclick="closeLightbox()">
+  <button class="bp-lightbox-close" onclick="closeLightbox()">✕</button>
+  <img id="bpLightboxImg" src="" alt="">
+</div>
+
+
+<!-- ALL NEWS PANEL -->
+<div id="all-news-panel">
+  <div class="anp-header">
+    <div class="anp-header-left">
+      <div class="anp-logo">ANGO <span>ELITE</span> SOCCER</div>
+      <div class="anp-headline">📰 Todas as Notícias &amp; Transferências</div>
+    </div>
+    <button class="anp-close" onclick="closeAllNews()">✕</button>
+  </div>
+  <div class="anp-toolbar">
+    <input class="anp-search" id="anpSearch" type="text" placeholder="🔍  Pesquisar notícia...">
+    <select class="anp-filter" id="anpCat">
+      <option value="">Todas as Categorias</option>
+      <option value="Transferência">Transferência</option>
+      <option value="Licenciamento">Licenciamento</option>
+      <option value="Talentos">Talentos</option>
+      <option value="Parceria">Parceria</option>
+      <option value="Evento">Evento</option>
+    </select>
+    <select class="anp-filter" id="anpSort">
+      <option value="recente">Mais Recente</option>
+      <option value="titulo">Título A–Z</option>
+    </select>
+    <button class="anp-clear" onclick="resetAnpFilters()">↺ Limpar</button>
+    <span class="anp-count" id="anpCount"></span>
+  </div>
+  <div class="anp-body">
+    <div class="anp-grid" id="anpGrid"></div>
+  </div>
+</div>
+
+<!-- PLAYER MANAGEMENT PANEL -->
+<div id="player-mgmt">
+  <div class="pmgmt-header">
+    <div style="display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap">
+      <div class="pmgmt-logo">ANGO <span>ELITE</span> SOCCER</div>
+      <div class="pmgmt-title">⚙ Gestão de Jogadores</div>
+    </div>
+    <button class="pmgmt-close" onclick="closeMgmt()">✕</button>
+  </div>
+  <div class="pmgmt-toolbar">
+    <input class="pmgmt-search" id="mgmtSearch" type="text" placeholder="🔍  Pesquisar jogador, clube...">
+    
+    <select class="pmgmt-filter" id="mgmtPos">
+      <option value="">Todas as Posições</option>
+      <option value="avancado">Avançados</option>
+      <option value="medio">Médios</option>
+      <option value="defesa">Defesas</option>
+      <option value="guarda-redes">Guarda-Redes</option>
+    </select>
+
+    <select class="pmgmt-filter" id="mgmtSort">
+      <option value="name">Ordenar: Nome A–Z</option>
+      <option value="age">Ordenar: Idade ↑</option>
+    </select>
+
+    <button class="pmgmt-sort-btn" onclick="resetMgmtFilters()">↺ Limpar</button>
+    
+    <div class="bp-view-btns">
+      <button class="bp-view-btn active" id="mgmtViewGrid" onclick="setMgmtView('grid')" title="Grid">⊞</button>
+      <button class="bp-view-btn" id="mgmtViewList" onclick="setMgmtView('list')" title="Lista">☰</button>
+    </div>
+    <span class="pmgmt-count" id="mgmtCount">8 jogadores</span>
+  </div>
+  <div class="pmgmt-body">
+    <div class="pmgmt-grid" id="mgmtGrid"></div>
+  </div>
+</div>
+
+<!-- NEWS ARTICLE MODAL -->
+<div class="news-modal-overlay" id="newsModal">
+  <div class="news-modal">
+    <button class="news-modal-close" onclick="closeNewsModal()">✕</button>
+
+    <!-- ESQUERDA: conteúdo da notícia -->
+    <div class="news-modal-body">
+      <div class="news-modal-cat" id="newsModalCat"></div>
+      <h2 class="news-modal-title" id="newsModalTitle"></h2>
+      <div class="news-modal-meta" id="newsModalMeta"></div>
+      <div class="news-modal-content" id="newsModalContent"></div>
+      <div class="news-modal-share">
+        <span data-i18n="news.share">Partilhar:</span>
+        <button class="news-share-btn" onclick="showToast('Link copiado! 🔗')" data-i18n="news.copyLink">🔗 Copiar Link</button>
+        <button class="news-share-btn" onclick="showToast('A abrir WhatsApp...')">📱 WhatsApp</button>
+        <button class="news-share-btn" onclick="showToast('A partilhar no LinkedIn...')">💼 LinkedIn</button>
+      </div>
+    </div>
+
+    <!-- DIREITA: imagem a full height -->
+    <div class="news-modal-img-wrap">
+      <img class="news-modal-hero" id="newsModalImg" src="" alt="">
+    </div>
+
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="playerModal">
+  <div class="modal" id="modalContent">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-header">
+      <div class="modal-photo"><img id="modalImg" src="" alt=""></div>
+      <div class="modal-info">
+        <p class="modal-pos" id="modalPos"></p>
+        <h2 class="modal-name" id="modalName"></h2>
+        <p class="modal-club" id="modalClub"></p>
+        <div class="modal-meta" id="modalMeta"></div>
+      </div>
+    </div>
+    <div class="modal-body">
+      <!-- Estatísticas da época -->
+      <div class="modal-season-stats" id="modalStats"></div>
+      <!-- Atributos com barras -->
+      <div id="modalAttrs" style="margin-bottom:1.5rem"></div>
+      <button class="modal-contact-btn" id="modalContactBtn" onclick="expressInterest()">
+        ⚡ Tenho Interesse Neste Atleta
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- NEWS -->
+<section id="news">
+  <div class="section-header">
+    <p class="section-label reveal" data-i18n="section.news.label">Últimas Notícias</p>
+    <h2 class="section-title reveal reveal-d1" data-i18n="section.news.title">Notícias &amp; Transferências</h2>
+    <p class="reveal reveal-d2" data-i18n="section.news.sub">Acompanhe as últimas movimentações e novidades da Ango Elite Soccer</p>
+  </div>
+  <div class="news-grid" id="newsGrid"></div>
+  <div class="news-more reveal">
+    <button class="btn-secondary" style="display:inline-flex" onclick="openAllNews()" data-i18n="news.viewAll">Ver Todas as Notícias →</button>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-header">
+    <p class="section-label reveal" data-i18n="section.testimonials.label">Depoimentos</p>
+    <h2 class="section-title reveal reveal-d1" data-i18n="section.testimonials.title">O Que Dizem de Nós</h2>
+    <p class="reveal reveal-d2" data-i18n="section.testimonials.sub">A confiança dos nossos atletas e parceiros é o nosso maior prémio</p>
+  </div>
+  <div class="testimonials-slider" id="testimonialsSlider"></div>
+</section>
+
+<!-- CTA BANNER -->
+<section id="cta-banner">
+  <div class="cta-banner-label reveal" data-i18n="cta.label">O Teu Futuro Começa Aqui</div>
+  <h2 class="cta-banner-title reveal reveal-d1" data-i18n="cta.title">Pronto Para O Próximo Nível?</h2>
+  <p class="cta-banner-sub reveal reveal-d2" data-i18n="cta.sub">Junta-te à agência angolana líder em gestão de carreiras de futebolistas. Vamos construir o teu percurso de excelência juntos.</p>
+  <button class="btn-dark reveal reveal-d3" onclick="openContactModal()" data-i18n="cta.btn">Falar Com a Nossa Equipa →</button>
+</section>
+
+<!-- CONTACTS -->
+<section id="contacts">
+  <div class="contacts-info">
+    <p class="section-label reveal" data-i18n="section.contacts.label">Contactos</p>
+    <h2 class="section-title reveal reveal-d1" data-i18n="section.contacts.title">Entre em Contacto</h2>
+    <div class="orange-line reveal reveal-d2"></div>
+    <p class="reveal reveal-d2" style="font-size:.9rem;line-height:1.8;color:var(--grey);margin-bottom:1rem" data-i18n="contacts.sub">A nossa equipa está disponível para responder a todas as suas questões sobre gestão de carreiras, transferências e representação desportiva.</p>
+    <div class="contact-links">
+      <a href="https://wa.me/244900000000" target="_blank" class="contact-link-item reveal reveal-d2">
+        <div class="contact-link-icon">📱</div>
+        <div><div class="contact-link-label">WhatsApp</div><div class="contact-link-value">+244 900 000 000</div></div>
+      </a>
+      <a href="mailto:info@angoelitesoccer.com" class="contact-link-item reveal reveal-d3">
+        <div class="contact-link-icon">✉️</div>
+        <div><div class="contact-link-label">Email</div><div class="contact-link-value">info@angoelitesoccer.com</div></div>
+      </a>
+      <div class="contact-link-item reveal reveal-d4">
+        <div class="contact-link-icon">📍</div>
+        <div><div class="contact-link-label">Sede</div><div class="contact-link-value">Talatona, Condomínio Conchas, Casa n.º 1 · Luanda, Angola</div></div>
+      </div>
+      <div class="contact-link-item reveal reveal-d5">
+        <div class="contact-link-icon">🪪</div>
+        <div><div class="contact-link-label">NIF</div><div class="contact-link-value">5484067979 · Intermediário FAF Licenciado</div></div>
+      </div>
+    </div>
+  </div>
+  <div>
+    <p class="section-label reveal" data-i18n="section.contacts.label">Enviar Mensagem</p>
+    <h2 class="section-title reveal reveal-d1" style="font-size:2rem;margin-bottom:2rem" data-i18n="form.title">Formulário<br>de Contacto</h2>
+    <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+      <div id="athlete-interest-banner" style="display:none;background:var(--orange-dim);border:1px solid var(--border);padding:1rem 1.2rem;margin-bottom:.5rem;display:none">
+        <div style="font-family:'Oswald',sans-serif;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:.3rem">Interesse em Atleta</div>
+        <div id="athlete-interest-text" style="font-size:.85rem;color:var(--white)"></div>
+        <button type="button" onclick="clearAthleteInterest()" style="margin-top:.6rem;background:none;border:none;color:var(--grey);font-size:.72rem;cursor:pointer;font-family:'Oswald',sans-serif;letter-spacing:.1em;text-transform:uppercase;">✕ Remover</button>
+      </div>
+      <input type="hidden" id="fathlete" name="athlete">
+      <div class="form-row">
+        <div class="form-group">
+          <label data-i18n="form.name">Nome Completo *</label>
+          <input type="text" id="fname" placeholder="O seu nome" data-i18n-ph="form.ph.name" required>
+        </div>
+        <div class="form-group">
+          <label data-i18n="form.email">Email *</label>
+            <input type="email" id="femail" placeholder="O seu email" data-i18n-ph="form.ph.email" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Telefone / WhatsApp</label>
+        <div style="display:flex;gap:.5rem">
+      <select id="ftel-code" style="width:110px;flex-shrink:0;background:var(--bg3);border:1px solid var(--border);color:var(--white);padding:.6rem .5rem;font-size:.78rem;border-radius:4px">
+              <option value="+244">🇦🇴 +244</option>
+              <option value="+351">🇵🇹 +351</option>
+              <option value="+34">🇪🇸 +34</option>
+              <option value="+33">🇫🇷 +33</option>
+              <option value="+44">🇬🇧 +44</option>
+              <option value="+1">🇺🇸 +1</option>
+              <option value="+55">🇧🇷 +55</option>
+              <option value="+27">🇿🇦 +27</option>
+              <option value="+258">🇲🇿 +258</option>
+              <option value="+245">🇬🇼 +245</option>
+              <option value="+239">🇸🇹 +239</option>
+              <option value="+238">🇨🇻 +238</option>
+              <option value="+972">🇮🇱 +972</option>
+              <option value="+49">🇩🇪 +49</option>
+              <option value="+39">🇮🇹 +39</option>
+              <option value="+234">🇳🇬 +234</option>
+              <option value="+254">🇰🇪 +254</option>
+              <option value="+212">🇲🇦 +212</option>
+              <option value="+971">🇦🇪 +971</option>
+            </select>
+          <input type="tel" id="ftel" placeholder="900 000 000" style="flex:1">
+        </div>
+      </div>
+      <div class="form-group">
+        <label data-i18n="form.subject">Assunto *</label>
+        <select id="fsubject" required>
+          <option value="" data-i18n="form.select">Seleccione o assunto</option>
+          <option data-i18n="form.s1">Representação de Atleta</option>
+          <option data-i18n="form.s2">Transferência / Negociação</option>
+          <option data-i18n="form.s3">Parceria Comercial</option>
+          <option data-i18n="form.s4">Descoberta de Talento</option>
+          <option data-i18n="form.s5">Outro</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label data-i18n="form.msg">Mensagem *</label>
+        <textarea id="fmsg" placeholder="Descreva o que procura..." data-i18n-ph="form.ph.msg" required></textarea>
+      </div>
+      <button type="submit" class="btn-primary" style="width:100%;justify-content:center">
+        <span data-i18n="form.send">Enviar Mensagem ⚡</span>
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo-main">ANGO <span>ELITE</span> SOCCER</div>
+      <p data-i18n="footer.brand.desc">A agência angolana líder em gestão de carreiras de futebolistas. Comprometidos com a excelência, transparência e profissionalismo desde 2017.</p>
+      <div class="social-links">
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/angoelitesoccer" class="social-btn" title="Instagram" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/angoelitesoccer" class="social-btn" title="Facebook" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@angoelitesoccer" class="social-btn" title="YouTube" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/company/angoelitesoccer" class="social-btn" title="LinkedIn" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@angoelitesoccer" class="social-btn" title="TikTok" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.links">Links Rápidos</h4>
+      <ul>
+        <li><a href="#about" data-i18n="nav.about">Sobre Nós</a></li>
+        <li><a href="#leadership" data-i18n="nav.leadership">Liderança</a></li>
+        <li><a href="#athletes" data-i18n="nav.athletes">Atletas</a></li>
+        <li><a href="#services" data-i18n="nav.services">Serviços</a></li>
+        <li><a href="#news" data-i18n="nav.news">Notícias</a></li>
+        <li><a href="#testimonials">Depoimentos</a></li>
+        <li><a href="javascript:void(0)" onclick="openBusinessProfile()">Perfil de Negócio</a></li>
+        <li><a href="#contacts">Contactos</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.services">Serviços</h4>
+      <ul>
+        <li><a href="#services" data-i18n="footer.svc1">Gestão de Carreira</a></li>
+        <li><a href="#services" data-i18n="footer.svc2">Transferências</a></li>
+        <li><a href="#services" data-i18n="footer.svc3">Descoberta de Talentos</a></li>
+        <li><a href="#services" data-i18n="footer.svc4">Assessoria Jurídica</a></li>
+        <li><a href="#services" data-i18n="footer.svc5">Representação Int'l</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.contact">Contacto</h4>
+      <ul>
+        <li><a href="#" data-i18n="footer.address">Talatona, Luanda</a></li>
+        <li><a href="#" data-i18n="footer.nif">NIF: 5484067979</a></li>
+        <li><a href="#">info@angoelitesoccer.com</a></li>
+        <li><a href="#" data-i18n="footer.faf">Licenciado FAF 2018</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-i18n="footer.copy">© 2025 Ango Elite Soccer Athletes – Prestação de Serviços, Lda. Todos os direitos reservados.</span>
+    <div style="display:flex;gap:1.5rem;flex-wrap:wrap">
+      <a href="#" data-i18n="footer.privacy">Política de Privacidade</a>
+      <a href="#" data-i18n="footer.terms">Termos e Condições</a>
+      <a href="#" data-i18n="footer.cookies">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+<!-- <script src="js/script.js"></script> -->
+<script>
+
+// ── DATA ──
+
+
+
+const partners = ['Premier League','La Liga','UEFA','Serie A','Bundesliga','Ligue 1','CAF','Girabola','MLS','Eredivisie','Liga Portugal','Champions League','Premier League','La Liga','UEFA','Serie A','Bundesliga','Ligue 1','CAF','FAF Angola','MLS','Eredivisie','Liga Portugal','Champions League'];
+
+// Posições por idioma
+const posTranslations = {
+  pt:{'Médio Centro':'Médio Centro','Defesa Central':'Defesa Central','Médio Ofensivo':'Médio Ofensivo','Médio Defensivo':'Médio Defensivo','Extremo':'Extremo','Lateral Esquerdo':'Lateral Esquerdo','Ponta de Lança':'Ponta de Lança'},
+  en:{'Médio Centro':'Central Midfielder','Defesa Central':'Centre Back','Médio Ofensivo':'Attacking Midfielder','Médio Defensivo':'Defensive Midfielder','Extremo':'Winger','Lateral Esquerdo':'Left Back','Ponta de Lança':'Striker'},
+  es:{'Médio Centro':'Centrocampista','Defesa Central':'Defensa Central','Médio Ofensivo':'Centrocampista Ofensivo','Médio Defensivo':'Centrocampista Defensivo','Extremo':'Extremo','Lateral Esquerdo':'Lateral Izquierdo','Ponta de Lança':'Delantero Centro'},
+  fr:{'Médio Centro':'Milieu Central','Defesa Central':'Défenseur Central','Médio Ofensivo':'Milieu Offensif','Médio Defensivo':'Milieu Défensif','Extremo':'Ailier','Lateral Esquerdo':'Latéral Gauche','Ponta de Lança':'Avant-Centre'},
+};
+const catTranslations = {
+  pt:{'medio':'Médios','avancado':'Avançados','defesa':'Defesas','guarda-redes':'Guarda-Redes'},
+  en:{'medio':'Midfielders','avancado':'Forwards','defesa':'Defenders','guarda-redes':'Goalkeepers'},
+  es:{'medio':'Centrocampistas','avancado':'Delanteros','defesa':'Defensas','guarda-redes':'Porteros'},
+  fr:{'medio':'Milieux','avancado':'Attaquants','defesa':'Défenseurs','guarda-redes':'Gardiens'},
+};
+// Nationality translation
+const natTranslations = {
+  en:{'Angola':'Angola','Gâmbia':'Gambia','Brasil':'Brazil','Guiné-Bissau':'Guinea-Bissau','Senegal':'Senegal'},
+  es:{'Angola':'Angola','Gâmbia':'Gambia','Brasil':'Brasil','Guiné-Bissau':'Guinea-Bisáu','Senegal':'Senegal'},
+  fr:{'Angola':'Angola','Gâmbia':'Gambie','Brasil':'Brésil','Guiné-Bissau':'Guinée-Bissau','Senegal':'Sénégal'},
+};
+
+const athletes = [
+  // ─────────────────────────────────────────────────────────────────────────
+  // Campo "featured": true  → aparece em "Jogadores em Destaque" (secção pública)
+  //                   false → apenas disponível no Painel de Negócio (bizPlayers)
+  // ─────────────────────────────────────────────────────────────────────────
+  {id:1,featured:true,name:'Adama Jatta',pos:'Médio Centro',cat:'medio',club:'Desportivo da Huíla',age:18,nat:'Gâmbia',height:'1.72m',foot:'Esquerdo',img:'image/image05.jpg',goals:9,assists:6,apps:22,rating:7.8,attrs:[{n:'Velocidade',v:91},{n:'Drible',v:88},{n:'Finalização',v:82},{n:'Cruzamento',v:79},{n:'Pressing',v:80}]},
+  {id:2,featured:true,name:'Natan Elioteiro',pos:'Defesa Central',cat:'defesa',club:'Projecto Brincando com a Bola',age:21,nat:'Brasil',height:'1.77m',foot:'Direito',img:'image/Foto04.jpeg',goals:7,assists:11,apps:24,rating:7.9,attrs:[{n:'Criatividade',v:89},{n:'Passe',v:87},{n:'Drible',v:84},{n:'Finalização',v:75},{n:'Visão de Jogo',v:86}]},
+  {id:3,featured:true,name:'Gabriel Santos',pos:'Médio Centro',cat:'medio',club:'Jaraf (Senegal)',age:21,nat:'Brasil',height:'1.85m',foot:'Direito',img:'image/Foto03.jpeg',goals:2,assists:1,apps:26,rating:7.7,attrs:[{n:'Marcação',v:88},{n:'Jogo Aéreo',v:90},{n:'Leitura',v:85},{n:'Força',v:87},{n:'Saída a Jogar',v:76}]},
+  {id:4,featured:true,name:'Motivado',pos:'Extremo esquerdo/Direito',cat:'avançado',club:'FC Luanda',age:20,nat:'Angola',height:'1.70m',foot:'Direito',img:'image/image13.jpg',goals:3,assists:4,apps:20,rating:7.6,attrs:[{n:'Intercepção',v:87},{n:'Marcação',v:85},{n:'Passe',v:80},{n:'Força',v:84},{n:'Liderança',v:78}]},
+  {id:5,featured:true,name:'Miguel',pos:'Extremo esquerdo/Direito',cat:'avançado',club:'Luanda City',age:19,nat:'Angola',height:'1.83m',foot:'Esquerdo',img:'image/image18.jpg',goals:1,assists:2,apps:18,rating:7.5,attrs:[{n:'Marcação',v:86},{n:'Jogo Aéreo',v:84},{n:'Velocidade',v:82},{n:'Leitura',v:80},{n:'Força',v:85}]},
+  {id:6,featured:true,name:'José Jó',pos:'Lateral esquerdo',cat:'defesa',club:'Interclube',age:22,nat:'Guiné Bissau',height:'1.76m',foot:'Esquerdo',img:'image/image20.jpg',goals:5,assists:8,apps:21,rating:7.7,attrs:[{n:'Visão de Jogo',v:88},{n:'Passe',v:86},{n:'Drible',v:83},{n:'Finalização',v:77},{n:'Pressing',v:79}]},
+  {id:7,featured:true,name:'Filipe Pantrurrilha',pos:'Extremo esquerdo/Direito',cat:'avancado',club:'FC Luanda',age:17,nat:'Brasil',height:'1.70m',foot:'Esquerdo',img:'image/image22.png',goals:6,assists:5,apps:15,rating:7.4,attrs:[{n:'Velocidade',v:93},{n:'Drible',v:90},{n:'Finalização',v:78},{n:'Cruzamento',v:80},{n:'Pressing',v:77}]},
+  {id:8,featured:true,name:'Nemamja',pos:'Médio centro',cat:'medio',club:'FC Luanda',age:21,nat:'Angola',height:'1.78m',foot:'Direito',img:'image/image24.jpg',goals:3,assists:7,apps:23,rating:7.8,attrs:[{n:'Ataque',v:86},{n:'Defesa',v:84},{n:'Velocidade',v:88},{n:'Cruzamento',v:83},{n:'Resistência',v:82}]},
+  {id:9,featured:true,name:'Elizandro',pos:'Extremo esquerdo/Direito',cat:'avancado',club:'Desportivo da Huíla',age:22,nat:'Angola',height:'1.81m',foot:'Esquerdo',img:'image/fundo.jpg',goals:14,assists:4,apps:28,rating:8.0,attrs:[{n:'Finalização',v:90},{n:'Posicionamento',v:88},{n:'Cabeceamento',v:85},{n:'Velocidade',v:80},{n:'Protecção de Bola',v:83}]},
+  {id:10,featured:true,name:'Gabriel Santos',pos:'Médio centro/defensivo',cat:'medio',club:'Desportivo da Huíla',age:21,nat:'Brasil',height:'1.74m',foot:'Esquerdo',img:'image/Foto16.jpeg',goals:8,assists:9,apps:25,rating:7.9,attrs:[{n:'Drible',v:91},{n:'Velocidade',v:89},{n:'Cruzamento',v:85},{n:'Finalização',v:79},{n:'Pressing',v:82}]},
+  {id:11,featured:true,name:'Thiaguinho',pos:'Médio centro',cat:'medio',club:'Desportivo da Huíla',age:17,nat:'Brasil',height:'1.79m',foot:'Direito',img:'image/image23.jpg',goals:11,assists:3,apps:22,rating:7.8,attrs:[{n:'Finalização',v:88},{n:'Velocidade',v:87},{n:'Posicionamento',v:84},{n:'Força',v:80},{n:'Drible',v:78}]},
+  {id:12,featured:true,name:'Fuscano Gomes',pos:'Médio Ofensivo',cat:'medio',club:'FC Luanda',age:19,nat:'Gâmbia',height:'1.76m',foot:'Esquerdo',img:'image/Foto19.jpeg',goals:6,assists:10,apps:24,rating:7.9,attrs:[{n:'Criatividade',v:90},{n:'Passe',v:88},{n:'Drible',v:85},{n:'Finalização',v:76},{n:'Visão de Jogo',v:87}]},
+  {id:13,name:'Emerson',pos:'Extremo esquerdo/Direito',cat:'avancado',club:'FC Luanda',age:19,nat:'Brasil',height:'1.80m',foot:'Direito',img:'image/Foto17.jpeg',goals:10,assists:2,apps:20,rating:7.7,attrs:[{n:'Finalização',v:87},{n:'Posicionamento',v:85},{n:'Cabeceamento',v:82},{n:'Velocidade',v:83},{n:'Força',v:80}]},
+  /*
+  {id:14,name:'Natan Elioterio',pos:'Defesa Central',cat:'defesa',club:'Cerrado Sport Clube',age:19,nat:'Brasil',height:'1.84m',foot:'Direito',img:'image/fundo.jpg',goals:1,assists:1,apps:16,rating:7.4,attrs:[{n:'Marcação',v:85},{n:'Jogo Aéreo',v:87},{n:'Força',v:86},{n:'Leitura',v:81},{n:'Saída a Jogar',v:77}]},
+  {id:15,name:'Miguel Nzau',pos:'Extremo',cat:'avancado',club:'Guelson FC',age:19,nat:'Angola',height:'1.73m',foot:'Direito',img:'image/fundo.jpg',goals:7,assists:6,apps:18,rating:7.5,attrs:[{n:'Velocidade',v:90},{n:'Drible',v:88},{n:'Finalização',v:80},{n:'Cruzamento',v:82},{n:'Pressing',v:78}]},
+  {id:16,name:'Gabriel Santos',pos:'Extremo',cat:'avancado',club:'Guelson FC',age:19,nat:'Brasil',height:'1.75m',foot:'Esquerdo',img:'image/fundo.jpg',goals:8,assists:7,apps:19,rating:7.6,attrs:[{n:'Drible',v:89},{n:'Velocidade',v:88},{n:'Finalização',v:81},{n:'Cruzamento',v:83},{n:'Pressing',v:80}]},
+  */
+  ];
+
+// Depoimentos com traduções por idioma
+const testimonialsData = {
+  pt:[
+    {text:'A Ango Elite Soccer mudou a minha vida. Graças ao Gésio e à sua equipa consegui a minha transferência para o Desportivo da Huíla com contrato profissional. Profissionalismo e dedicação sem igual.',name:'Juni',role:'Extremo · Desportivo da Huíla',img:'image/Foto03.jpeg',stars:5},
+    {text:'Uma agência séria e de confiança. Trataram de toda a negociação da minha transferência para a Estrela da Amadora com total transparência. Recomendo a qualquer jogador africano.',name:'Buba Jammeh',role:'Médio · Estrela da Amadora (Portugal)',img:'image/Foto04.jpeg',stars:5},
+    {text:'Fui negociado do Livingston FC da Escócia para o Petro de Luanda pela Ango Elite Soccer. Todo o processo foi tratado com profissionalismo e rapidez. Uma agência de topo em África.',name:'Dolly Menga',role:'Forward · Petro de Luanda',img:'image/Foto03.jpeg',stars:5},
+    {text:'Profissionais de alto nível que conhecem o mercado angolano e internacional como poucos. A minha transferência para o FC Serpa em Portugal foi um sonho tornado realidade.',name:'João Mucuia',role:'Avançado · FC Serpa (Portugal)',img:'image/Foto03.jpeg',stars:5},
+  ],
+  en:[
+    {text:'Ango Elite Soccer changed my life. Thanks to Gésio and his team I got my transfer to Desportivo da Huíla with a professional contract. Unmatched professionalism and dedication.',name:'Juni',role:'Winger · Desportivo da Huíla',img:'image/Foto03.jpeg',stars:5},
+    {text:'A serious and trustworthy agency. They handled all the negotiation of my transfer to Estrela da Amadora with full transparency. I recommend them to any African player.',name:'Buba Jammeh',role:'Midfielder · Estrela da Amadora (Portugal)',img:'image/Foto04.jpeg',stars:5},
+    {text:'I was negotiated from Livingston FC in Scotland to Petro de Luanda by Ango Elite Soccer. The entire process was handled with professionalism and speed. A top agency in Africa.',name:'Dolly Menga',role:'Forward · Petro de Luanda',img:'image/Foto03.jpeg',stars:5},
+    {text:'Top-level professionals who know the Angolan and international market like few others. My transfer to FC Serpa in Portugal was a dream come true.',name:'João Mucuia',role:'Forward · FC Serpa (Portugal)',img:'image/Foto03.jpeg',stars:5},
+  ],
+  es:[
+    {text:'Ango Elite Soccer cambió mi vida. Gracias a Gésio y su equipo conseguí mi transferencia al Desportivo da Huíla con contrato profesional. Profesionalismo y dedicación sin igual.',name:'Juni',role:'Extremo · Desportivo da Huíla',img:'image/Foto03.jpeg',stars:5},
+    {text:'Una agencia seria y de confianza. Gestionaron toda la negociación de mi transferencia a la Estrela da Amadora con total transparencia. La recomiendo a cualquier jugador africano.',name:'Buba Jammeh',role:'Centrocampista · Estrela da Amadora (Portugal)',img:'image/Foto04.jpeg',stars:5},
+    {text:'Fui negociado del Livingston FC de Escocia al Petro de Luanda por Ango Elite Soccer. Todo el proceso fue manejado con profesionalismo y rapidez. Una agencia de primer nivel en África.',name:'Dolly Menga',role:'Delantero · Petro de Luanda',img:'image/Foto03.jpeg',stars:5},
+    {text:'Profesionales de alto nivel que conocen el mercado angoleño e internacional como pocos. Mi transferencia al FC Serpa en Portugal fue un sueño hecho realidad.',name:'João Mucuia',role:'Delantero · FC Serpa (Portugal)',img:'image/Foto03.jpeg',stars:5},
+  ],
+  fr:[
+    {text:"Ango Elite Soccer a changé ma vie. Grâce à Gésio et son équipe, j\'ai obtenu mon transfert au Desportivo da Huíla avec un contrat professionnel. Professionnalisme et dévouement inégalés.",name:'Juni',role:'Ailier · Desportivo da Huíla',img:'image/Foto03.jpeg',stars:5},
+    {text:"Une agence sérieuse et de confiance. Ils ont géré toute la négociation de mon transfert à l\'Estrela da Amadora en toute transparence. Je la recommande à tout joueur africain.",name:'Buba Jammeh',role:'Milieu · Estrela da Amadora (Portugal)',img:'image/Foto04.jpeg',stars:5},
+    {text:"J\'ai été négocié du Livingston FC d\'Écosse vers le Petro de Luanda par Ango Elite Soccer. Tout le processus a été traité avec professionnalisme et rapidité. Une agence de premier plan en Afrique.",name:'Dolly Menga',role:'Attaquant · Petro de Luanda',img:'image/Foto03.jpeg',stars:5},
+    {text:"Des professionnels de haut niveau qui connaissent le marché angolais et international comme peu d'autres. Mon transfert au FC Serpa au Portugal était un rêve devenu réalité.",name:'João Mucuia',role:'Attaquant · FC Serpa (Portugal)',img:'image/Foto03.jpeg',stars:5},
+  ],
+};
+let testimonials = testimonialsData.pt;
+
+// ── NEWS DATA — com traduções ──
+const newsData = {
+  pt:[
+    {featured:true,cat:'Transferência',title:'Rui Tavares assina pelo Recreativo de Huelva após negociação da Ango Elite Soccer',excerpt:'A Ango Elite Soccer concluiu mais uma transferência internacional de sucesso. O avançado Rui Tavares, com 22 golos na última época, rumou ao futebol espanhol num negócio histórico para o futebol angolano.',date:'15 Abril 2025',img:'image/Foto04.jpeg'},
+    {cat:'Licenciamento',title:'Ango Elite Soccer renova licença FAF para o biénio 2025–2026',excerpt:'A Federação Angolana de Futebol confirmou a renovação do estatuto de intermediário licenciado da agência, reforçando o compromisso com a legalidade e transparência.',date:'2 Março 2025',img:'image/Foto07.jpeg'},
+    {cat:'Talentos',title:'Lucas Baptista convocado pela selecção sub-23 de Angola',excerpt:'O extremo Lucas Baptista, representado pela Ango Elite Soccer, foi chamado à selecção angolana de sub-23 para o torneio de qualificação para os Jogos Africanos.',date:'18 Fevereiro 2025',img:'image/Foto09.jpeg'},
+    {cat:'Parceria',title:'Ango Elite Soccer formaliza parceria com academia europeia de topo',excerpt:'Nova parceria estratégica abre portas a jovens talentos angolanos para formação em academias de referência no continente europeu.',date:'5 Janeiro 2025',img:'image/Foto10.jpeg'},
+    {cat:'Evento',title:'CEO Gésio Rodrigues presente na Cimeira de Agentes da CAF no Cairo',excerpt:'O fundador e CEO da Ango Elite Soccer representou Angola na cimeira continental de agentes desportivos organizada pela Confederação Africana de Futebol.',date:'10 Dezembro 2024',img:'image/Foto11.jpeg'},
+  ],
+  en:[
+    {featured:true,cat:'Transfer',title:'Rui Tavares signs for Recreativo de Huelva after Ango Elite Soccer negotiation',excerpt:'Ango Elite Soccer completed another successful international transfer. Striker Rui Tavares, with 22 goals last season, moved to Spanish football in a historic deal for Angolan football.',date:'15 April 2025',img:'image/Foto04.jpeg'},
+    {cat:'Licensing',title:'Ango Elite Soccer renews FAF licence for 2025–2026 biennium',excerpt:'The Angolan Football Federation confirmed the renewal of the agency\'s licensed intermediary status, reinforcing the commitment to legality and transparency.',date:'2 March 2025',img:'image/Foto07.jpeg'},
+    {cat:'Talents',title:'Lucas Baptista called up by Angola Under-23 national team',excerpt:'Winger Lucas Baptista, represented by Ango Elite Soccer, was called to the Angolan Under-23 national team for the African Games qualification tournament.',date:'18 February 2025',img:'image/Foto09.jpeg'},
+    {cat:'Partnership',title:'Ango Elite Soccer formalises partnership with top European academy',excerpt:'New strategic partnership opens doors for young Angolan talents to train at reference academies on the European continent.',date:'5 January 2025',img:'image/Foto10.jpeg'},
+    {cat:'Event',title:'CEO Gésio Rodrigues present at CAF Agents Summit in Cairo',excerpt:'The founder and CEO of Ango Elite Soccer represented Angola at the continental sports agents summit organised by the Confederation of African Football.',date:'10 December 2024',img:'image/Foto11.jpeg'},
+  ],
+  es:[
+    {featured:true,cat:'Transferencia',title:'Rui Tavares firma por el Recreativo de Huelva tras negociación de Ango Elite Soccer',excerpt:'Ango Elite Soccer completó otra exitosa transferencia internacional. El delantero Rui Tavares, con 22 goles la última temporada, se fue al fútbol español en un negocio histórico.',date:'15 Abril 2025',img:'image/Foto04.jpeg'},
+    {cat:'Licencia',title:'Ango Elite Soccer renueva la licencia FAF para el bienio 2025–2026',excerpt:'La Federación Angoleña de Fútbol confirmó la renovación del estatuto de intermediario licenciado de la agencia, reforzando el compromiso con la legalidad.',date:'2 Marzo 2025',img:'image/Foto07.jpeg'},
+    {cat:'Talentos',title:'Lucas Baptista convocado por la selección sub-23 de Angola',excerpt:'El extremo Lucas Baptista, representado por Ango Elite Soccer, fue llamado a la selección angoleña sub-23 para el torneo de clasificación de los Juegos Africanos.',date:'18 Febrero 2025',img:'image/Foto09.jpeg'},
+    {cat:'Asociación',title:'Ango Elite Soccer formaliza asociación con academia europea de primer nivel',excerpt:'Nueva asociación estratégica abre puertas a jóvenes talentos angoleños para formarse en academias de referencia en Europa.',date:'5 Enero 2025',img:'image/Foto10.jpeg'},
+    {cat:'Evento',title:'El CEO Gésio Rodrigues presente en la Cumbre de Agentes de la CAF en El Cairo',excerpt:'El fundador y CEO de Ango Elite Soccer representó a Angola en la cumbre continental de agentes deportivos organizada por la Confederación Africana de Fútbol.',date:'10 Diciembre 2024',img:'image/Foto11.jpeg'},
+  ],
+  fr:[
+    {featured:true,cat:'Transfert',title:"Rui Tavares signe pour le Recreativo de Huelva après négociation d\'Ango Elite Soccer",excerpt:"Ango Elite Soccer a conclu un autre transfert international réussi. L'attaquant Rui Tavares, avec 22 buts la saison dernière, a rejoint le football espagnol dans un accord historique.",date:'15 Avril 2025',img:'image/Foto04.jpeg'},
+    {cat:'Licence',title:'Ango Elite Soccer renouvelle la licence FAF pour le biennium 2025–2026',excerpt:"La Fédération Angolaise de Football a confirmé le renouvellement du statut d'intermédiaire agréé de l\'agence, renforçant l'engagement envers la légalité.",date:'2 Mars 2025',img:'image/Foto07.jpeg'},
+    {cat:'Talents',title:"Lucas Baptista convoqué par l\'équipe nationale angolaise des moins de 23 ans",excerpt:"L'ailier Lucas Baptista, représenté par Ango Elite Soccer, a été appelé dans l\'équipe nationale angolaise des moins de 23 ans pour le tournoi de qualification des Jeux Africains.",date:'18 Février 2025',img:'image/Foto09.jpeg'},
+    {cat:'Partenariat',title:"Ango Elite Soccer formalise un partenariat avec une académie européenne de référence",excerpt:'Un nouveau partenariat stratégique ouvre des portes aux jeunes talents angolais pour se former dans des académies de référence sur le continent européen.',date:'5 Janvier 2025',img:'image/Foto10.jpeg'},
+    {cat:'Événement',title:'Le PDG Gésio Rodrigues présent au Sommet des Agents de la CAF au Caire',excerpt:"Le fondateur et PDG d\'Ango Elite Soccer a représenté l\'Angola au sommet continental des agents sportifs organisé par la Confédération Africaine de Football.",date:'10 Décembre 2024',img:'image/Foto11.jpeg'},
+  ],
+};
+let news = newsData.pt;
+// ── NEWS DATA ──
+// (news array moved above)
+
+// ── BUILD NEWS ──
+const newsFullContent = {
+  0: `<p>A Ango Elite Soccer Athletes concluiu mais uma transferência internacional de sucesso que marca um momento histórico para o futebol angolano. O avançado Rui Tavares, com 22 golos e 5 assistências na última época pela Kabuscorp SP, assinou um contrato de dois anos com o Recreativo de Huelva, clube da segunda divisão espanhola.</p><p>A negociação, liderada pelo CEO Gésio Rodrigues, decorreu ao longo de três meses e envolveu conversações com cinco clubes europeus antes da decisão final. "Este é o resultado de anos de trabalho consistente e da confiança que os clubes europeus depositam na seriedade da nossa agência", afirmou Gésio Rodrigues.</p><p>Rui Tavares torna-se assim o quarto atleta representado pela Ango Elite Soccer a ingressar no futebol espanhol nos últimos dois anos, consolidando a presença da agência no mercado ibérico. A transferência inclui uma cláusula de recompra a favor da Kabuscorp SP.</p><p>O jogador, de 28 anos, é considerado um dos avançados mais completos do futebol angolano e deverá juntar-se ao plantel do Recreativo de Huelva para a pré-temporada em Julho de 2025.</p>`,
+  1: `<p>A Federação Angolana de Futebol confirmou oficialmente a renovação do estatuto de intermediário licenciado da Ango Elite Soccer Athletes para o biénio 2025–2026, reforçando o compromisso contínuo da empresa com a legalidade e transparência no futebol angolano.</p><p>A renovação foi processada após auditoria completa às operações da agência, verificando o cumprimento integral dos regulamentos da FIFA e da FAF em todas as transferências intermediadas durante o período 2023–2024. A Ango Elite Soccer foi uma das poucas agências a obter renovação imediata sem condicionantes.</p><p>"Manter o licenciamento actualizado é uma prioridade absoluta para nós. É a garantia que damos aos atletas, aos clubes e às famílias de que trabalhamos sempre dentro da lei", declarou o CEO Gésio Rodrigues em comunicado.</p>`,
+  2: `<p>O extremo Lucas Baptista, representado pela Ango Elite Soccer Athletes, recebeu a primeira convocatória para a selecção angolana de sub-23, que vai disputar a fase de qualificação para os Jogos Africanos em Agosto de 2025.</p><p>Lucas Baptista, de 21 anos, destacou-se na última época pelo Recreativo do Libolo com 12 golos e 10 assistências em 25 jogos, sendo considerado um dos jovens mais promissores do futebol angolano. A sua velocidade, drible e capacidade de finalização têm atraído a atenção de vários clubes europeus.</p><p>"Estamos muito orgulhosos da convocatória do Lucas. É o reconhecimento do trabalho que ele tem feito e do acompanhamento próximo que a nossa equipa tem dado à sua carreira", referiu a Ango Elite Soccer em nota oficial.</p>`,
+  3: `<p>A Ango Elite Soccer Athletes formalizou uma parceria estratégica com uma academia de futebol de referência no continente europeu, abrindo novas oportunidades para jovens talentos angolanos acederem a formação de alto nível fora do país.</p><p>O acordo prevê a realização de estágios de curta e longa duração para atletas entre os 16 e os 21 anos representados pela agência, com avaliação técnica por parte de treinadores certificados UEFA. Os melhores perfis poderão ser integrados nas equipas de formação da academia parceira.</p><p>Os detalhes da academia parceira serão divulgados em breve por questões de confidencialidade contratual. A parceria entra em vigor a partir de Setembro de 2025.</p>`,
+  4: `<p>O CEO Gésio Rodrigues representou Angola na Cimeira de Agentes Desportivos organizada pela Confederação Africana de Futebol (CAF) no Cairo, Egipto, a 10 de Dezembro de 2024. O evento reuniu mais de 150 agentes e intermediários de todo o continente africano.</p><p>Durante a cimeira, Gésio Rodrigues participou num painel de discussão sobre "O Papel dos Intermediários no Desenvolvimento do Futebol Africano", onde partilhou a experiência da Ango Elite Soccer no mercado angolano e as estratégias adoptadas para projecção internacional dos atletas.</p><p>A presença neste tipo de fóruns internacionais reflecte o reconhecimento crescente da Ango Elite Soccer como agência de referência em Angola e o trabalho contínuo de networking que tem permitido abrir portas em mercados como Portugal, Espanha, França e países do Golfo.</p>`,
+};
+(function(){
+  const grid = document.getElementById('newsGrid');
+  news.forEach((n,i) => {
+    const card = document.createElement('div');
+    card.className = 'news-card reveal' + (n.featured?' featured':'') + (i>0?' reveal-d'+(Math.min(i,5)):' ');
+    card.innerHTML = `
+      <div class="news-card-img-wrap">
+        <img class="news-card-img" src="${n.img}" alt="${n.title}" loading="lazy">
+      </div>
+      <div class="news-card-body">
+        <span class="news-card-cat">${n.cat}</span>
+        <div class="news-card-title">${n.title}</div>
+        <p class="news-card-excerpt">${n.excerpt}</p>
+        <div class="news-card-footer">
+          <span>📅 ${n.date}</span>
+          <span class="news-card-read">Ler mais →</span>
+        </div>
+      </div>`;
+    // Apenas o botão "Ler mais" abre o modal
+    card.querySelector('.news-card-read').addEventListener('click', () => openNewsModal(i));
+    grid.appendChild(card);
+  });
+})();
+
+// ── NEWS MODAL ──
+function openNewsModal(idx){
+  const n = news[idx];
+  document.getElementById('newsModalImg').src = n.img;
+  document.getElementById('newsModalCat').textContent = n.cat;
+  document.getElementById('newsModalTitle').textContent = n.title;
+  document.getElementById('newsModalMeta').innerHTML = `<span>📅 ${n.date}</span><span>🏷️ ${n.cat}</span><span>✍️ Ango Elite Soccer</span>`;
+  document.getElementById('newsModalContent').innerHTML = newsFullContent[idx] || `<p>${n.excerpt}</p>`;
+  document.getElementById('newsModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeNewsModal(){
+  document.getElementById('newsModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.getElementById('newsModal').addEventListener('click', e => { if(e.target===e.currentTarget) closeNewsModal(); });
+
+// ══════════════════════════════════════════════════════════════
+// SISTEMA DE IDIOMAS COMPLETO — PT · EN · ES · FR
+// ══════════════════════════════════════════════════════════════
+const i18n = {
+  pt:{
+    'nav.about':'Sobre Nós','nav.leadership':'Liderança','nav.athletes':'Jogadores','nav.services':'Serviços','nav.business':'Perfil de Negócio','nav.news':'Notícias','nav.contacts':'Contactos','nav.cta':'Falar Connosco',
+    flag:'🇦🇴',code:'PT',
+    'hero.title2a':'+120',
+    'hero.title2b':'TRANSFERÊNCIAS',
+    'hero.title2c':'NACIONAIS',
+    'hero.title3a':'LEGAL.',
+    'hero.title3b':'REGU',
+    'hero.title3c':'LADO.',
+    'hero.title4a':'DO',
+    'hero.title4b':'GIRASSOL',
+    'hero.title4c':'AO MUNDO',
+    'ceo.tag5':'NIF 5484067979',
+    'ceo.badge.small':'Fundação',
+    'partner.tag1':'Agente FIFA',
+    'partner.tag2':'SG Management Int\'l',
+    'partner.tag3':'Mercado Israelita',
+    'partner.tag4':'Parceiro Estratégico',
+    'partner.fact3':'Israel',
+    'partner.badge.small':'Agente<br>Licenciado',
+    'footer.address':'Talatona, Luanda',
+    'footer.nif':'NIF: 5484067979',
+    'footer.faf':'Licenciado FAF 2018',
+    'form.ph.name':'O seu nome',
+    'form.ph.email':'O seu email',
+    'form.ph.msg':'Descreva o que procura...',
+    'form.select':'Seleccione o assunto',
+    'footer.svc1':'Gestão de Carreira',
+    'footer.svc2':'Transferências',
+    'footer.svc3':'Descoberta de Talentos',
+    'footer.svc4':'Assessoria Jurídica',
+    'footer.svc5':'Representação Int\'l',
+    'athlete.viewProfile':'Ver Perfil →',
+    'section.athletes.label':'Os Nossos Atletas',
+    'section.athletes.sub':'Representamos os melhores talentos do futebol angolano',
+    'section.news.sub':'Acompanhe as últimas movimentações e novidades da Ango Elite Soccer',
+    'section.testimonials.label':'Depoimentos',
+    'section.testimonials.title':'O Que Dizem de Nós',
+    'section.testimonials.sub':'A confiança dos nossos atletas e parceiros é o nosso maior prémio',
+    'news.viewAll':'Ver Todas as Notícias →',
+    'news.readMore':'Ler mais →',
+    'news.share':'Partilhar:',
+    'news.copyLink':'🔗 Copiar Link',
+    'modal.interest':'⚡ Tenho Interesse Neste Atleta',
+    'about.p1':'A Ango Elite Soccer Athletes é uma empresa de direito angolano fundada a 18 de Maio de 2017, com sede em Talatona, Luanda. Sob a liderança do CEO Gésio Rodrigues, tornou-se a maior agência de intermediação desportiva e gestão de carreiras de futebolistas de Angola.',
+    'about.p2':'Reconhecida como a empresa que mais transferências intermediou no futebol angolano, actuamos com total conformidade legal, sendo licenciados pela Federação Angolana de Futebol (FAF) desde Dezembro de 2018.',
+    'about.feat1':'Líder em volume de transferências em Angola',
+    'about.feat2':'Intermediário oficialmente licenciado pela FAF',
+    'about.feat3':'Presença nos mercados nacional e internacional',
+    'about.feat4':'Actuação legal, transparente e regulada',
+    'stat.transfers':'Transferências Intermediadas',
+    'stat.athletes':'Atletas Agenciados',
+    'stat.countries':'Países Alcançados',
+    'stat.years':'Anos de Excelência',
+    'section.services.sub':'Soluções completas para gestão de carreiras desportivas',
+    'svc6.name':'Representação Internacional',
+    'svc6.desc':'Representação de atletas angolanos nos mercados europeu, africano e global, com uma rede de contactos sólida e consolidada nos maiores clubes do mundo.',
+    'ceo.bio1':'Fundador e acionista maioritário da Ango Elite Soccer Athletes, Gésio Rodrigues liderou a empresa desde a sua constituição a 18 de Maio de 2017. Sob a sua liderança, a agência transformou-se na maior referência do futebol angolano em intermediação de transferências.',
+    'ceo.bio2':'A sua visão estratégica e rede de contactos internacionais posicionaram a agência como a entidade que mais transferências intermediou no futebol angolano. Em Dezembro de 2018, obteve o licenciamento oficial da FAF — Comunicado N.º 050/FAF.',
+    'ceo.fact1':'Transferências Intermediadas',
+    'ceo.fact2':'Agência em Angola',
+    'ceo.fact3':'Países Alcançados',
+    'ceo.fact4':'Anos de Excelência',
+    'ceo.tag1':'Fundador',
+    'ceo.tag2':'CEO',
+    'ceo.tag3':'Agente FAF',
+    'ceo.tag4':'Intermediário FIFA',
+    'partner.divider':'Parceiro Principal',
+    'partner.bio1':'Proprietário e Agente FIFA israelita, Shachar Greenberg é considerado um dos empresários mais influentes de Israel no futebol. Responsável pelas maiores transferências do mercado israelita para o exterior, lidera a SG Management International.',
+    'partner.bio2':'A sua parceria estratégica com a Ango Elite Soccer Athletes abre portas ao mercado europeu e médio-oriental, potenciando a internacionalização dos atletas angolanos ao mais alto nível competitivo mundial.',
+    'partner.fact1':'Anos de Experiência FIFA',
+    'partner.fact2':'Transferências Coordenadas',
+    'partner.fact4':'Agente em Israel',
+    'form.title':'Formulário de Contacto',
+    'footer.brand.desc':'A agência angolana líder em gestão de carreiras de futebolistas. Comprometidos com a excelência, transparência e profissionalismo desde 2017.',
+    'footer.links':'Links Rápidos',
+    'footer.services':'Serviços',
+    'footer.contact':'Contacto',
+    'footer.copy':'© 2025 Ango Elite Soccer Athletes – Prestação de Serviços, Lda. Todos os direitos reservados.',
+    'footer.privacy':'Política de Privacidade',
+    'footer.terms':'Termos e Condições',
+    'footer.cookies':'Cookies',
+    'cta.sub':'Junta-te à agência angolana líder em gestão de carreiras de futebolistas. Vamos construir o teu percurso de excelência juntos.',
+    'hero.badge1':'Agência Certificada FAF · Desde 2017','hero.sub1':'A agência angolana líder em gestão de carreiras de futebolistas e intermediação de transferências nacionais e internacionais.','hero.btn1a':'⚽ Ver Jogadores','hero.btn1b':'Sobre a Agência →','hero.stat1a':'Fundação','hero.stat1b':'Em Angola','hero.stat1c':'Licenciado',
+    'hero.badge2':'Líderes em Transferências · Angola','hero.sub2':'Em 7 anos intermediámos mais de 120 transferências de Jogadores nacionais. Presença activa em 18 países, com rede consolidada na Europa, África e Médio Oriente.','hero.btn2a':'⚽ Os Nossos Jogadores','hero.btn2b':'Contactar →','hero.stat2a':'Transferências','hero.stat2b':'Países','hero.stat2c':'Jogadores',
+    'hero.badge3':'Comunicado N.º 050/FAF · Dez 2018','hero.sub3':'Intermediário oficialmente licenciado pela Federação Angolana de Futebol. Todas as nossas operações cumprem os regulamentos da FIFA e da FAF.','hero.btn3a':'🏆 Ver Licenciamento','hero.btn3b':'Os Nossos Serviços →','hero.stat3a':'Licenciado','hero.stat3b':'Regulado','hero.stat3c':'Legal',
+    'hero.badge4':'Talentos Angolanos · Mundo','hero.sub4':'Descobrimos, desenvolvemos e projectamos os melhores talentos do futebol angolano no panorama internacional.','hero.btn4a':'🔍 Ver Talentos','hero.btn4b':'Representação →','hero.stat4a':'Representados','hero.stat4b':'Anos','hero.stat4c':'Internacional',
+    'hero.scroll':'Scroll',
+    'about.label':'Sobre a Agência','about.title':'A Agência que Angola Escolhe','about.p1':'A Ango Elite Soccer Athletes é a maior agência angolana de intermediação de transferências de futebolistas, fundada em 2017 por Gésio Rodrigues, com licença oficial da FAF (Comunicado N.º 050/FAF, Dezembro 2018).','about.p2':'A nossa missão é proteger, desenvolver e projectar carreiras de futebolistas angolanos no mercado nacional e internacional, com total conformidade legal com os regulamentos FIFA e FAF.','about.feat1':'Agência licenciada pela FAF — Comunicado N.º 050/FAF','about.feat2':'Presença em 18 países · Europa, África e Médio Oriente','about.feat3':'Conformidade total com regulamentos FIFA e FAF','about.feat4':'Rede de scouting activa em todas as províncias de Angola','about.badge.big':'7+','about.badge.small':'Anos de Excelência',
+    'section.athletes.label':'Os Nossos Jogadores','section.athletes.title':'Talentos que Representamos','section.services.label':'O Que Fazemos','section.services.title':'Os Nossos Serviços','section.leadership.label':'Liderança','section.leadership.title':'Fundador & Parceiro Principal','section.leadership.sub':'A visão e a parceria por detrás da maior agência de futebol angolana','section.news.label':'Últimas Notícias','section.news.title':'Em Destaque','section.contacts.label':'Contactos','section.contacts.title':'Entre em Contacto',
+    'filter.all':'Todos','filter.forward':'Avançados','filter.mid':'Médios','filter.def':'Defesas','filter.gk':'Guarda-Redes','filter.viewAll':'⚙ Ver Todos Jogadores',
+    'svc1.name':'Gestão de Carreiras Desportivas de Jogadores','svc1.desc':'Acompanhamento integral e personalizado da carreira de futebolistas profissionais, desde a negociação de contratos até ao planeamento estratégico de longo prazo.',
+    'svc2.name':'Intermediação de Negócios de Futebol','svc2.desc':'Negociação e facilitação de transferências nacionais e internacionais com total conformidade legal, transparência e profissionalismo.',
+    'svc3.name':'Observação e Scouting','svc3.desc':'Identificação e promoção de jovens promessas do futebol angolano, preparando-as com profissionalismo para o mercado profissional de topo.',
+    'svc4.name':'Consultoria em Constituição de Sociedades Anónimas e Desportivas','svc4.desc':'Apoio jurídico especializado em contratos desportivos, regulamentos FIFA, FAF e direito do trabalho desportivo em Angola e no estrangeiro.',
+    'svc5.name':'Consultoria Desportiva','svc5.desc':'Consultoria estratégica em patrocínios, parcerias comerciais, direitos de imagem e oportunidades de investimento no desporto angolano.',
+    'cta.label':'Pronto para o Próximo Nível?','cta.title':'Junte-se à Família Ango Elite Soccer','cta.sub':'Seja atleta, clube ou investidor — estamos aqui para criar valor no futebol angolano.','cta.btn':'Falar Com a Nossa Equipa →',
+    'contacts.sub':'A nossa equipa está disponível para responder a todas as suas questões sobre gestão de carreiras, transferências e representação desportiva.',
+    'form.name':'Nome Completo *','form.email':'Email *','form.phone':'Telefone / WhatsApp','form.subject':'Assunto *','form.msg':'Mensagem *','form.send':'Enviar Mensagem ⚡','form.s1':'Representação de Atleta','form.s2':'Transferência / Negociação','form.s3':'Parceria Comercial','form.s4':'Descoberta de Talento','form.s5':'Outro',
+    'footer.links':'Links Rápidos','footer.rights':'Todos os direitos reservados.',
+    'modal.age':'Idade','modal.height':'Altura','modal.nat':'Nacionalidade','modal.foot':'Pé Preferido','modal.goals':'Golos','modal.assists':'Assist.','modal.apps':'Jogos','modal.rating':'Rating','modal.interest':'⚡ Tenho Interesse Neste Atleta',
+    'ceo.eyebrow':'Fundador & CEO','ceo.role':'Acionista Maioritário · Intermediário FAF Licenciado','ceo.bio1':'Fundador e acionista maioritário da Ango Elite Soccer Athletes, Gésio Rodrigues liderou a empresa desde a sua constituição a 18 de Maio de 2017.','ceo.bio2':'A sua visão estratégica e rede de contactos internacionais posicionaram a agência como a entidade que mais transferências intermediou no futebol angolano.',
+    'partner.eyebrow':'Parceiro Estratégico Internacional','partner.role':'Agente FIFA Licenciado · SG Management International',
+  },
+  en:{
+    'nav.about':'About Us','nav.leadership':'Leadership','nav.athletes':'Players','nav.services':'Services','nav.business':'Business Profile','nav.news':'News','nav.contacts':'Contact','nav.cta':'Contact Us',
+    flag:'🇬🇧',code:'EN',
+    'hero.title2a':'+120',
+    'hero.title2b':'TRANSFERS',
+    'hero.title2c':'NATIONAL',
+    'hero.title3a':'LEGAL.',
+    'hero.title3b':'REGU',
+    'hero.title3c':'LATED.',
+    'hero.title4a':'FROM',
+    'hero.title4b':'SUNFLOWER',
+    'hero.title4c':'TO THE WORLD',
+    'ceo.tag5':'NIF 5484067979',
+    'ceo.badge.small':'Founded',
+    'partner.tag1':'FIFA Agent',
+    'partner.tag2':'SG Management Int\'l',
+    'partner.tag3':'Israeli Market',
+    'partner.tag4':'Strategic Partner',
+    'partner.fact3':'Israel',
+    'partner.badge.small':'Licensed<br>Agent',
+    'footer.address':'Talatona, Luanda',
+    'footer.nif':'Tax ID: 5484067979',
+    'footer.faf':'FAF Licensed 2018',
+    'form.ph.name':'Your name',
+    'form.ph.email':'Your email',
+    'form.ph.msg':'Describe what you are looking for...',
+    'form.select':'Select a subject',
+    'footer.svc1':'Career Management',
+    'footer.svc2':'Transfers',
+    'footer.svc3':'Talent Discovery',
+    'footer.svc4':'Legal Advisory',
+    'footer.svc5':'Int\'l Representation',
+    'athlete.viewProfile':'View Profile →',
+    'section.athletes.label':'Our Athletes',
+    'section.athletes.sub':'We represent the best talents in Angolan football',
+    'section.news.sub':'Follow the latest movements and news from Ango Elite Soccer',
+    'section.testimonials.label':'Testimonials',
+    'section.testimonials.title':'What They Say About Us',
+    'section.testimonials.sub':'The trust of our athletes and partners is our greatest reward',
+    'news.viewAll':'View All News →',
+    'news.readMore':'Read more →',
+    'news.share':'Share:',
+    'news.copyLink':'🔗 Copy Link',
+    'modal.interest':'⚡ I\'m Interested in This Athlete',
+    'about.p1':'Ango Elite Soccer Athletes is an Angolan company founded on 18 May 2017, headquartered in Talatona, Luanda. Under the leadership of CEO Gésio Rodrigues, it has become Angola\'s largest sports intermediation and footballer career management agency.',
+    'about.p2':'Recognised as the company that has intermediated the most transfers in Angolan football, we operate in full legal compliance, having been licensed by the FAF since December 2018.',
+    'about.feat1':'Leader in transfer volume in Angola',
+    'about.feat2':'Officially licensed intermediary by the FAF',
+    'about.feat3':'Presence in national and international markets',
+    'about.feat4':'Legal, transparent and regulated operations',
+    'stat.transfers':'Transfers Intermediated',
+    'stat.athletes':'Represented Athletes',
+    'stat.countries':'Countries Reached',
+    'stat.years':'Years of Excellence',
+    'section.services.sub':'Complete solutions for sports career management',
+    'svc6.name':'International Representation',
+    'svc6.desc':'Representation of Angolan athletes in the European, African and global markets, with a solid contact network in the world\'s biggest clubs.',
+    'ceo.bio1':'Founder and majority shareholder of Ango Elite Soccer Athletes, Gésio Rodrigues has led the company since its founding on 18 May 2017. Under his leadership, the agency has become the leading reference in Angolan football for transfer intermediation.',
+    'ceo.bio2':'His strategic vision and international network have positioned the agency as the entity that has intermediated the most transfers in Angolan football. In December 2018, he obtained official FAF licensing — Communiqué No. 050/FAF.',
+    'ceo.fact1':'Transfers Intermediated',
+    'ceo.fact2':'Agency in Angola',
+    'ceo.fact3':'Countries Reached',
+    'ceo.fact4':'Years of Excellence',
+    'ceo.tag1':'Founder',
+    'ceo.tag2':'CEO',
+    'ceo.tag3':'FAF Agent',
+    'ceo.tag4':'FIFA Intermediary',
+    'partner.divider':'Principal Partner',
+    'partner.bio1':'Owner and Israeli FIFA Agent, Shachar Greenberg is considered one of the most influential football businessmen in Israel. Responsible for the largest transfers from the Israeli market abroad, he leads SG Management International.',
+    'partner.bio2':'His strategic partnership with Ango Elite Soccer Athletes opens doors to the European and Middle Eastern market, boosting the internationalisation of Angolan athletes at the highest competitive level worldwide.',
+    'partner.fact1':'Years of FIFA Experience',
+    'partner.fact2':'Transfers Coordinated',
+    'partner.fact4':'Agent in Israel',
+    'form.title':'Contact Form',
+    'footer.brand.desc':'Angola\'s leading agency in footballer career management. Committed to excellence, transparency and professionalism since 2017.',
+    'footer.links':'Quick Links',
+    'footer.services':'Services',
+    'footer.contact':'Contact',
+    'footer.copy':'© 2025 Ango Elite Soccer Athletes – Services Company, Ltd. All rights reserved.',
+    'footer.privacy':'Privacy Policy',
+    'footer.terms':'Terms & Conditions',
+    'footer.cookies':'Cookies',
+    'cta.sub':'Join Angola\'s leading footballer career management agency. Let\'s build your path to excellence together.',
+    'hero.badge1':'FAF Certified Agency · Since 2017','hero.sub1':'Angola\'s leading agency in footballer career management and national and international transfer intermediation.','hero.btn1a':'⚽ View Players','hero.btn1b':'About the Agency →','hero.stat1a':'Founded','hero.stat1b':'In Angola','hero.stat1c':'Licensed',
+    'hero.badge2':'Transfer Leaders · Angola','hero.sub2':'In 7 years we have intermediated over 120 national player transfers. Active presence in 18 countries across Europe, Africa and the Middle East.','hero.btn2a':'⚽ Our Players','hero.btn2b':'Contact Us →','hero.stat2a':'Transfers','hero.stat2b':'Countries','hero.stat2c':'Players',
+    'hero.badge3':'Communiqué No. 050/FAF · Dec 2018','hero.sub3':'Officially licensed intermediary by the Angolan Football Federation. All our operations comply with FIFA and FAF regulations.','hero.btn3a':'🏆 View Licensing','hero.btn3b':'Our Services →','hero.stat3a':'Licensed','hero.stat3b':'Regulated','hero.stat3c':'Legal',
+    'hero.badge4':'Angolan Talents · World','hero.sub4':'We discover, develop and project the best Angolan football talents on the international stage.','hero.btn4a':'🔍 View Talents','hero.btn4b':'Representation →','hero.stat4a':'Represented','hero.stat4b':'Years','hero.stat4c':'International',
+    'hero.scroll':'Scroll',
+    'about.label':'About the Agency','about.title':'The Agency Angola Chooses','about.p1':'Ango Elite Soccer Athletes is Angola\'s largest football transfer intermediation agency, founded in 2017 by Gésio Rodrigues, with official FAF licence (Communiqué No. 050/FAF, December 2018).','about.p2':'Our mission is to protect, develop and project the careers of Angolan footballers in full legal compliance with FIFA and FAF regulations.','about.feat1':'FAF Licensed Agency — Communiqué No. 050/FAF','about.feat2':'Presence in 18 countries · Europe, Africa & Middle East','about.feat3':'Full compliance with FIFA and FAF regulations','about.feat4':'Active scouting network across all Angolan provinces','about.badge.big':'7+','about.badge.small':'Years of Excellence',
+    'section.athletes.label':'Our Players','section.athletes.title':'Talents We Represent','section.services.label':'What We Do','section.services.title':'Our Services','section.leadership.label':'Leadership','section.leadership.title':'Founder & Principal Partner','section.leadership.sub':'The vision and partnership behind Angola\'s leading football agency','section.news.label':'Latest News','section.news.title':'Featured','section.contacts.label':'Contact','section.contacts.title':'Get in Touch',
+    'filter.all':'All','filter.forward':'Forwards','filter.mid':'Midfielders','filter.def':'Defenders','filter.gk':'Goalkeepers','filter.viewAll':'⚙ View All Players',
+    'svc1.name':'Footballer Career Management','svc1.desc':'Comprehensive and personalised management of professional footballers\' careers, from contract negotiation to long-term strategic planning.',
+    'svc2.name':'Football Business Intermediation','svc2.desc':'Negotiation and facilitation of national and international transfers with full legal compliance, transparency and professionalism.',
+    'svc3.name':'Observation & Scouting','svc3.desc':'Identification and promotion of young Angolan football talents, professionally preparing them for the top professional market.',
+    'svc4.name':'Sports & Corporate Advisory','svc4.desc':'Specialised legal support in sports contracts, FIFA and FAF regulations, and sports labour law in Angola and abroad.',
+    'svc5.name':'Sports Consulting','svc5.desc':'Strategic consulting in sponsorships, commercial partnerships, image rights and investment opportunities in Angolan sport.',
+    'cta.label':'Ready for the Next Level?','cta.title':'Join the Ango Elite Soccer Family','cta.sub':'Whether athlete, club or investor — we are here to create value in Angolan football.','cta.btn':'Talk to Our Team →',
+    'contacts.sub':'Our team is available to answer all your questions about career management, transfers and sports representation.',
+    'form.name':'Full Name *','form.email':'Email *','form.phone':'Phone / WhatsApp','form.subject':'Subject *','form.msg':'Message *','form.send':'Send Message ⚡','form.s1':'Player Representation','form.s2':'Transfer / Negotiation','form.s3':'Commercial Partnership','form.s4':'Talent Discovery','form.s5':'Other',
+    'footer.links':'Quick Links','footer.rights':'All rights reserved.',
+    'modal.age':'Age','modal.height':'Height','modal.nat':'Nationality','modal.foot':'Preferred Foot','modal.goals':'Goals','modal.assists':'Assists','modal.apps':'Matches','modal.rating':'Rating','modal.interest':'⚡ I\'m Interested in This Athlete',
+    'ceo.eyebrow':'Founder & CEO','ceo.role':'Majority Shareholder · Licensed FAF Intermediary','ceo.bio1':'Founder and majority shareholder of Ango Elite Soccer Athletes, Gésio Rodrigues has led the company since its founding on 18 May 2017.','ceo.bio2':'His strategic vision and international contacts network have positioned the agency as the entity that has intermediated the most transfers in Angolan football.',
+    'partner.eyebrow':'International Strategic Partner','partner.role':'Licensed FIFA Agent · SG Management International',
+  },
+  es:{
+    'nav.about':'Sobre Nosotros','nav.leadership':'Liderazgo','nav.athletes':'Jugadores','nav.services':'Servicios','nav.business':'Perfil de Negocio','nav.news':'Noticias','nav.contacts':'Contacto','nav.cta':'Contáctanos',
+    flag:'🇪🇸',code:'ES',
+    'hero.title2a':'+120',
+    'hero.title2b':'TRANSFERENCIAS',
+    'hero.title2c':'NACIONALES',
+    'hero.title3a':'LEGAL.',
+    'hero.title3b':'REGU',
+    'hero.title3c':'LADO.',
+    'hero.title4a':'DEL',
+    'hero.title4b':'GIRASOL',
+    'hero.title4c':'AL MUNDO',
+    'ceo.tag5':'NIF 5484067979',
+    'ceo.badge.small':'Fundación',
+    'partner.tag1':'Agente FIFA',
+    'partner.tag2':'SG Management Int\'l',
+    'partner.tag3':'Mercado Israelí',
+    'partner.tag4':'Socio Estratégico',
+    'partner.fact3':'Israel',
+    'partner.badge.small':'Agente<br>Licenciado',
+    'footer.address':'Talatona, Luanda',
+    'footer.nif':'NIF: 5484067979',
+    'footer.faf':'Licenciado FAF 2018',
+    'form.ph.name':'Su nombre',
+    'form.ph.email':'Su correo electrónico',
+    'form.ph.msg':'Describa lo que busca...',
+    'form.select':'Seleccione el asunto',
+    'footer.svc1':'Gestión de Carrera',
+    'footer.svc2':'Transferencias',
+    'footer.svc3':'Descubrimiento de Talentos',
+    'footer.svc4':'Asesoría Jurídica',
+    'footer.svc5':'Representación Int\'l',
+    'athlete.viewProfile':'Ver Perfil →',
+    'section.athletes.label':'Nuestros Atletas',
+    'section.athletes.sub':'Representamos los mejores talentos del fútbol angoleño',
+    'section.news.sub':'Siga los últimos movimientos y noticias de Ango Elite Soccer',
+    'section.testimonials.label':'Testimonios',
+    'section.testimonials.title':'Lo Que Dicen de Nosotros',
+    'section.testimonials.sub':'La confianza de nuestros atletas y socios es nuestro mayor premio',
+    'news.viewAll':'Ver Todas las Noticias →',
+    'news.readMore':'Leer más →',
+    'news.share':'Compartir:',
+    'news.copyLink':'🔗 Copiar Enlace',
+    'modal.interest':'⚡ Me Interesa Este Atleta',
+    'about.p1':'Ango Elite Soccer Athletes es una empresa angoleña fundada el 18 de mayo de 2017, con sede en Talatona, Luanda. Bajo el liderazgo del CEO Gésio Rodrigues, se ha convertido en la mayor agencia de intermediación deportiva de Angola.',
+    'about.p2':'Reconocida como la empresa que más transferencias ha intermediado en el fútbol angoleño, actuamos con total conformidad legal, siendo licenciados por la FAF desde diciembre de 2018.',
+    'about.feat1':'Líder en volumen de transferencias en Angola',
+    'about.feat2':'Intermediario oficialmente licenciado por la FAF',
+    'about.feat3':'Presencia en los mercados nacional e internacional',
+    'about.feat4':'Actuación legal, transparente y regulada',
+    'stat.transfers':'Transferencias Intermediadas',
+    'stat.athletes':'Atletas Representados',
+    'stat.countries':'Países Alcanzados',
+    'stat.years':'Años de Excelencia',
+    'section.services.sub':'Soluciones completas para la gestión de carreras deportivas',
+    'svc6.name':'Representación Internacional',
+    'svc6.desc':'Representación de atletas angoleños en los mercados europeo, africano y global, con una red de contactos sólida en los mayores clubes del mundo.',
+    'ceo.bio1':'Fundador y accionista mayoritario de Ango Elite Soccer Athletes, Gésio Rodrigues ha liderado la empresa desde su constitución el 18 de mayo de 2017. Bajo su liderazgo, la agencia se ha convertido en la principal referencia del fútbol angoleño.',
+    'ceo.bio2':'Su visión estratégica ha posicionado a la agencia como la entidad que más transferencias ha intermediado en el fútbol angoleño. En diciembre de 2018, obtuvo la licencia oficial de la FAF — Comunicado N.º 050/FAF.',
+    'ceo.fact1':'Transferencias Intermediadas',
+    'ceo.fact2':'Agencia en Angola',
+    'ceo.fact3':'Países Alcanzados',
+    'ceo.fact4':'Años de Excelencia',
+    'ceo.tag1':'Fundador',
+    'ceo.tag2':'CEO',
+    'ceo.tag3':'Agente FAF',
+    'ceo.tag4':'Intermediario FIFA',
+    'partner.divider':'Socio Principal',
+    'partner.bio1':'Propietario y Agente FIFA israelí, Shachar Greenberg es considerado uno de los empresarios más influyentes de Israel en el fútbol. Responsable de las mayores transferencias del mercado israelí, lidera SG Management International.',
+    'partner.bio2':'Su asociación estratégica con Ango Elite Soccer Athletes abre puertas al mercado europeo y de Oriente Medio, potenciando la internacionalización de los atletas angoleños.',
+    'partner.fact1':'Años de Experiencia FIFA',
+    'partner.fact2':'Transferencias Coordinadas',
+    'partner.fact4':'Agente en Israel',
+    'form.title':'Formulario de Contacto',
+    'footer.brand.desc':'La agencia angoleña líder en gestión de carreras de futbolistas. Comprometidos con la excelencia desde 2017.',
+    'footer.links':'Enlaces Rápidos',
+    'footer.services':'Servicios',
+    'footer.contact':'Contacto',
+    'footer.copy':'© 2025 Ango Elite Soccer Athletes – Empresa de Servicios, Ltda. Todos los derechos reservados.',
+    'footer.privacy':'Política de Privacidad',
+    'footer.terms':'Términos y Condiciones',
+    'footer.cookies':'Cookies',
+    'cta.sub':'Únete a la agencia angoleña líder. Construyamos juntos tu camino hacia la excelencia.',
+    'hero.badge1':'Agencia Certificada FAF · Desde 2017','hero.sub1':'La agencia angoleña líder en gestión de carreras de futbolistas e intermediación de transferencias nacionales e internacionales.','hero.btn1a':'⚽ Ver Jugadores','hero.btn1b':'Sobre la Agencia →','hero.stat1a':'Fundación','hero.stat1b':'En Angola','hero.stat1c':'Licenciado',
+    'hero.badge2':'Líderes en Transferencias · Angola','hero.sub2':'En 7 años hemos intermediado más de 120 transferencias de jugadores nacionales. Presencia activa en 18 países con red consolidada en Europa, África y Oriente Medio.','hero.btn2a':'⚽ Nuestros Jugadores','hero.btn2b':'Contactar →','hero.stat2a':'Transferencias','hero.stat2b':'Países','hero.stat2c':'Jugadores',
+    'hero.badge3':'Comunicado N.º 050/FAF · Dic 2018','hero.sub3':'Intermediario oficialmente licenciado por la Federación Angoleña de Fútbol. Todas nuestras operaciones cumplen los reglamentos de la FIFA y la FAF.','hero.btn3a':'🏆 Ver Licencia','hero.btn3b':'Nuestros Servicios →','hero.stat3a':'Licenciado','hero.stat3b':'Regulado','hero.stat3c':'Legal',
+    'hero.badge4':'Talentos Angoleños · Mundo','hero.sub4':'Descubrimos, desarrollamos y proyectamos los mejores talentos del fútbol angoleño en el panorama internacional.','hero.btn4a':'🔍 Ver Talentos','hero.btn4b':'Representación →','hero.stat4a':'Representados','hero.stat4b':'Años','hero.stat4c':'Internacional',
+    'hero.scroll':'Desplazar',
+    'about.label':'Sobre la Agencia','about.title':'La Agencia que Angola Elige','about.p1':'Ango Elite Soccer Athletes es la mayor agencia angoleña de intermediación de transferencias de futbolistas, fundada en 2017 por Gésio Rodrigues, con licencia oficial de la FAF.','about.p2':'Nuestra misión es proteger, desarrollar y proyectar carreras de futbolistas angoleños en el mercado nacional e internacional, en total conformidad legal con los reglamentos FIFA y FAF.','about.feat1':'Agencia licenciada por la FAF — Comunicado N.º 050/FAF','about.feat2':'Presencia en 18 países · Europa, África y Oriente Medio','about.feat3':'Total conformidad con reglamentos FIFA y FAF','about.feat4':'Red de scouting activa en todas las provincias de Angola','about.badge.big':'7+','about.badge.small':'Años de Excelencia',
+    'section.athletes.label':'Nuestros Jugadores','section.athletes.title':'Talentos que Representamos','section.services.label':'Lo Que Hacemos','section.services.title':'Nuestros Servicios','section.leadership.label':'Liderazgo','section.leadership.title':'Fundador y Socio Principal','section.leadership.sub':'La visión y asociación detrás de la principal agencia de fútbol de Angola','section.news.label':'Últimas Noticias','section.news.title':'Destacado','section.contacts.label':'Contacto','section.contacts.title':'Ponte en Contacto',
+    'filter.all':'Todos','filter.forward':'Delanteros','filter.mid':'Centrocampistas','filter.def':'Defensas','filter.gk':'Porteros','filter.viewAll':'⚙ Ver Todos los Jugadores',
+    'svc1.name':'Gestión de Carreras Deportivas','svc1.desc':'Acompañamiento integral y personalizado de la carrera de futbolistas profesionales, desde la negociación de contratos hasta la planificación estratégica a largo plazo.',
+    'svc2.name':'Intermediación de Negocios de Fútbol','svc2.desc':'Negociación y facilitación de transferencias nacionales e internacionales con total conformidad legal, transparencia y profesionalismo.',
+    'svc3.name':'Observación y Scouting','svc3.desc':'Identificación y promoción de jóvenes promesas del fútbol angoleño, preparándolas profesionalmente para el mercado profesional de élite.',
+    'svc4.name':'Consultoría Deportiva y Jurídica','svc4.desc':'Apoyo jurídico especializado en contratos deportivos, reglamentos FIFA y FAF, y derecho laboral deportivo en Angola y en el extranjero.',
+    'svc5.name':'Consultoría Deportiva','svc5.desc':'Consultoría estratégica en patrocinios, asociaciones comerciales, derechos de imagen y oportunidades de inversión en el deporte angoleño.',
+    'cta.label':'¿Listo para el Siguiente Nivel?','cta.title':'Únete a la Familia Ango Elite Soccer','cta.sub':'Sea atleta, club o inversor — estamos aquí para crear valor en el fútbol angoleño.','cta.btn':'Hablar con Nuestro Equipo →',
+    'contacts.sub':'Nuestro equipo está disponible para responder todas sus preguntas sobre gestión de carreras, transferencias y representación deportiva.',
+    'form.name':'Nombre Completo *','form.email':'Email *','form.phone':'Teléfono / WhatsApp','form.subject':'Asunto *','form.msg':'Mensaje *','form.send':'Enviar Mensaje ⚡','form.s1':'Representación de Jugador','form.s2':'Transferencia / Negociación','form.s3':'Asociación Comercial','form.s4':'Descubrimiento de Talento','form.s5':'Otro',
+    'footer.links':'Enlaces Rápidos','footer.rights':'Todos los derechos reservados.',
+    'modal.age':'Edad','modal.height':'Altura','modal.nat':'Nacionalidad','modal.foot':'Pie Preferido','modal.goals':'Goles','modal.assists':'Asist.','modal.apps':'Partidos','modal.rating':'Rating','modal.interest':'⚡ Me Interesa Este Atleta',
+    'ceo.eyebrow':'Fundador y CEO','ceo.role':'Accionista Mayoritario · Intermediario FAF Licenciado','ceo.bio1':'Fundador y accionista mayoritario de Ango Elite Soccer Athletes, Gésio Rodrigues ha liderado la empresa desde su constitución el 18 de mayo de 2017.','ceo.bio2':'Su visión estratégica y red de contactos internacionales han posicionado a la agencia como la entidad que más transferencias ha intermediado en el fútbol angoleño.',
+    'partner.eyebrow':'Socio Estratégico Internacional','partner.role':'Agente FIFA Licenciado · SG Management International',
+  },
+  fr:{
+    'nav.about':'À Propos','nav.leadership':'Direction','nav.athletes':'Joueurs','nav.services':'Services','nav.business':'Profil Commercial','nav.news':'Actualités','nav.contacts':'Contact','nav.cta':'Nous Contacter',
+    flag:'🇫🇷',code:'FR',
+    'hero.title2a':'+120',
+    'hero.title2b':'TRANSFERTS',
+    'hero.title2c':'NATIONAUX',
+    'hero.title3a':'LÉGAL.',
+    'hero.title3b':'RÉGU',
+    'hero.title3c':'LÉ.',
+    'hero.title4a':'DU',
+    'hero.title4b':'TOURNESOL',
+    'hero.title4c':'AU MONDE',
+    'ceo.tag5':'NIF 5484067979',
+    'ceo.badge.small':'Fondation',
+    'partner.tag1':'Agent FIFA',
+    'partner.tag2':'SG Management Int\'l',
+    'partner.tag3':'Marché Israélien',
+    'partner.tag4':'Partenaire Stratégique',
+    'partner.fact3':'Israël',
+    'partner.badge.small':'Agent<br>Agréé',
+    'footer.address':'Talatona, Luanda',
+    'footer.nif':'NIF: 5484067979',
+    'footer.faf':'Agréé FAF 2018',
+    'form.ph.name':'Votre nom',
+    'form.ph.email':'Votre adresse e-mail',
+    'form.ph.msg':'Décrivez ce que vous recherchez...',
+    'form.select':'Sélectionnez le sujet',
+    'footer.svc1':'Gestion de Carrière',
+    'footer.svc2':'Transferts',
+    'footer.svc3':'Découverte de Talents',
+    'footer.svc4':'Conseil Juridique',
+    'footer.svc5':'Représentation Int\'l',
+    'athlete.viewProfile':'Voir Profil →',
+    'section.athletes.label':'Nos Athlètes',
+    'section.athletes.sub':'Nous représentons les meilleurs talents du football angolais',
+    'section.news.sub':'Suivez les derniers mouvements et actualités d\'Ango Elite Soccer',
+    'section.testimonials.label':'Témoignages',
+    'section.testimonials.title':'Ce Qu\'ils Disent de Nous',
+    'section.testimonials.sub':'La confiance de nos athlètes et partenaires est notre plus grande récompense',
+    'news.viewAll':'Voir Toutes les Actualités →',
+    'news.readMore':'Lire la suite →',
+    'news.share':'Partager:',
+    'news.copyLink':'🔗 Copier le lien',
+    'modal.interest':'⚡ Je Suis Intéressé par Cet Athlète',
+    'about.p1':'Ango Elite Soccer Athletes est une entreprise angolaise fondée le 18 mai 2017, dont le siège est à Talatona, Luanda. Sous la direction du PDG Gésio Rodrigues, elle est devenue la plus grande agence d\'intermédiation sportive d\'Angola.',
+    'about.p2':'Reconnue comme l\'entreprise ayant intermédiée le plus de transferts dans le football angolais, nous opérons en totale conformité légale, étant licenciés par la FAF depuis décembre 2018.',
+    'about.feat1':'Leader en volume de transferts en Angola',
+    'about.feat2':'Intermédiaire officiellement agréé par la FAF',
+    'about.feat3':'Présence sur les marchés national et international',
+    'about.feat4':'Opérations légales, transparentes et réglementées',
+    'stat.transfers':'Transferts Intermediés',
+    'stat.athletes':'Athlètes Représentés',
+    'stat.countries':'Pays Atteints',
+    'stat.years':'Ans d\'Excellence',
+    'section.services.sub':'Solutions complètes pour la gestion de carrières sportives',
+    'svc6.name':'Représentation Internationale',
+    'svc6.desc':'Représentation des athlètes angolais sur les marchés européen, africain et mondial, avec un réseau de contacts solide dans les plus grands clubs du monde.',
+    'ceo.bio1':'Fondateur et actionnaire majoritaire d\'Ango Elite Soccer Athletes, Gésio Rodrigues a dirigé l\'entreprise depuis sa constitution le 18 mai 2017. L\'agence est devenue la principale référence du football angolais.',
+    'ceo.bio2':'Sa vision stratégique a positionné l\'agence comme l\'entité ayant intermédiée le plus de transferts dans le football angolais. En décembre 2018, il a obtenu l\'agrément officiel de la FAF.',
+    'ceo.fact1':'Transferts',
+    'ceo.fact2':'Agence en Angola',
+    'ceo.fact3':'Pays Atteints',
+    'ceo.fact4':'Ans d\'Excellence',
+    'ceo.tag1':'Fondateur',
+    'ceo.tag2':'PDG',
+    'ceo.tag3':'Agent FAF',
+    'ceo.tag4':'Intermédiaire FIFA',
+    'partner.divider':'Partenaire Principal',
+    'partner.bio1':'Propriétaire et Agent FIFA israélien, Shachar Greenberg est considéré comme l\'un des hommes d\'affaires les plus influents d\'Israël dans le football. Il dirige SG Management International.',
+    'partner.bio2':'Son partenariat stratégique avec Ango Elite Soccer Athletes ouvre des portes sur le marché européen et moyen-oriental.',
+    'partner.fact1':'Ans d\'Expérience FIFA',
+    'partner.fact2':'Transferts Coordonnés',
+    'partner.fact4':'Agent en Israël',
+    'form.title':'Formulaire de Contact',
+    'footer.brand.desc':'L\'agence angolaise leader dans la gestion de carrières de footballeurs. Engagés envers l\'excellence depuis 2017.',
+    'footer.links':'Liens Rapides',
+    'footer.services':'Services',
+    'footer.contact':'Contact',
+    'footer.copy':'© 2025 Ango Elite Soccer Athletes – Société de Services, Ltd. Tous droits réservés.',
+    'footer.privacy':'Politique de Confidentialité',
+    'footer.terms':'Conditions Générales',
+    'footer.cookies':'Cookies',
+    'cta.sub':'Rejoignez l\'agence angolaise leader. Construisons ensemble votre parcours d\'excellence.',
+    'hero.badge1':'Agence Certifiée FAF · Depuis 2017','hero.sub1':'L\'agence angolaise leader dans la gestion de carrières de footballeurs et l\'intermédia-tion de transferts nationaux et internationaux.','hero.btn1a':'⚽ Voir les Joueurs','hero.btn1b':'Sur l\'Agence →','hero.stat1a':'Fondation','hero.stat1b':'En Angola','hero.stat1c':'Agréé',
+    'hero.badge2':'Leaders en Transferts · Angola','hero.sub2':'En 7 ans, nous avons intermédiés plus de 120 transferts de joueurs nationaux. Présence active dans 18 pays avec réseau consolidé en Europe, Afrique et Moyen-Orient.','hero.btn2a':'⚽ Nos Joueurs','hero.btn2b':'Nous Contacter →','hero.stat2a':'Transferts','hero.stat2b':'Pays','hero.stat2c':'Joueurs',
+    'hero.badge3':'Communiqué N.º 050/FAF · Déc 2018','hero.sub3':'Intermédiaire officiellement agréé par la Fédération Angolaise de Football. Toutes nos opérations respectent les règlements FIFA et FAF.','hero.btn3a':'🏆 Voir l\'Agrément','hero.btn3b':'Nos Services →','hero.stat3a':'Agréé','hero.stat3b':'Régulé','hero.stat3c':'Légal',
+    'hero.badge4':'Talents Angolais · Monde','hero.sub4':'Nous découvrons, développons et projetons les meilleurs talents du football angolais sur la scène internationale.','hero.btn4a':'🔍 Voir les Talents','hero.btn4b':'Représentation →','hero.stat4a':'Représentés','hero.stat4b':'Années','hero.stat4c':'International',
+    'hero.scroll':'Défiler',
+    'about.label':'Sur l\'Agence','about.title':'L\'Agence que l\'Angola Choisit','about.p1':'Ango Elite Soccer Athletes est la plus grande agence angolaise d\'intermédia-tion de transferts de footballeurs, fondée en 2017 par Gésio Rodrigues, avec la licence officielle de la FAF.','about.p2':'Notre mission est de protéger, développer et projeter les carrières de footballeurs angolais sur le marché national et international, en pleine conformité légale avec les règlements FIFA et FAF.','about.feat1':'Agence agréée par la FAF — Communiqué N.º 050/FAF','about.feat2':'Présence dans 18 pays · Europe, Afrique et Moyen-Orient','about.feat3':'Conformité totale avec les règlements FIFA et FAF','about.feat4':'Réseau de scouting actif dans toutes les provinces d\'Angola','about.badge.big':'7+','about.badge.small':'Ans d\'Excellence',
+    'section.athletes.label':'Nos Joueurs','section.athletes.title':'Talents que Nous Représentons','section.services.label':'Ce Que Nous Faisons','section.services.title':'Nos Services','section.leadership.label':'Direction','section.leadership.title':'Fondateur & Partenaire Principal','section.leadership.sub':'La vision et le partenariat derrière la principale agence de football d\'Angola','section.news.label':'Dernières Actualités','section.news.title':'À la Une','section.contacts.label':'Contact','section.contacts.title':'Prenez Contact',
+    'filter.all':'Tous','filter.forward':'Attaquants','filter.mid':'Milieux','filter.def':'Défenseurs','filter.gk':'Gardiens','filter.viewAll':'⚙ Voir Tous les Joueurs',
+    'svc1.name':'Gestion de Carrières Sportives','svc1.desc':'Accompagnement intégral et personnalisé de la carrière de footballeurs professionnels, de la négociation de contrats à la planification stratégique à long terme.',
+    'svc2.name':'Intermédia-tion d\'Affaires Footballistiques','svc2.desc':'Négociation et facilitation de transferts nationaux et internationaux avec une totale conformité légale, transparence et professionnalisme.',
+    'svc3.name':'Observation & Scouting','svc3.desc':'Identification et promotion de jeunes talents du football angolais, les préparant professionnellement pour le marché professionnel de haut niveau.',
+    'svc4.name':'Conseil Sportif & Juridique','svc4.desc':'Soutien juridique spécialisé dans les contrats sportifs, les règlements FIFA et FAF, et le droit du travail sportif en Angola et à l\'étranger.',
+    'svc5.name':'Conseil Sportif','svc5.desc':'Conseil stratégique en sponsoring, partenariats commerciaux, droits à l\'image et opportunités d\'investissement dans le sport angolais.',
+    'cta.label':'Prêt pour le Prochain Niveau ?','cta.title':'Rejoignez la Famille Ango Elite Soccer','cta.sub':'Que vous soyez athlète, club ou investisseur — nous sommes là pour créer de la valeur dans le football angolais.','cta.btn':'Parler à Notre Équipe →',
+    'contacts.sub':'Notre équipe est disponible pour répondre à toutes vos questions sur la gestion de carrières, les transferts et la représentation sportive.',
+    'form.name':'Nom Complet *','form.email':'Email *','form.phone':'Téléphone / WhatsApp','form.subject':'Sujet *','form.msg':'Message *','form.send':'Envoyer le Message ⚡','form.s1':'Représentation de Joueur','form.s2':'Transfert / Négociation','form.s3':'Partenariat Commercial','form.s4':'Découverte de Talent','form.s5':'Autre',
+    'footer.links':'Liens Rapides','footer.rights':'Tous droits réservés.',
+    'modal.age':'Âge','modal.height':'Taille','modal.nat':'Nationalité','modal.foot':'Pied Préféré','modal.goals':'Buts','modal.assists':'Passes D.','modal.apps':'Matchs','modal.rating':'Note','modal.interest':'⚡ Je Suis Intéressé par Cet Athlète',
+    'ceo.eyebrow':'Fondateur & PDG','ceo.role':'Actionnaire Majoritaire · Intermédiaire FAF Agréé','ceo.bio1':'Fondateur et actionnaire majoritaire d\'Ango Elite Soccer Athletes, Gésio Rodrigues a dirigé l\'entreprise depuis sa création le 18 mai 2017.','ceo.bio2':'Sa vision stratégique et son réseau de contacts internationaux ont positionné l\'agence comme l\'entité ayant intermédiée le plus de transferts dans le football angolais.',
+    'partner.eyebrow':'Partenaire Stratégique International','partner.role':'Agent FIFA Agréé · SG Management International',
+  }
+};
+
+let currentLang = localStorage.getItem('lang') || 'pt';
+
+function setLang(lang){
+  currentLang = lang;
+  localStorage.setItem('lang', lang);
+  const t = i18n[lang];
+
+  // Traduzir todos os elementos estáticos com data-i18n
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.dataset.i18n;
+    if(t[key] !== undefined) el.textContent = t[key];
+  });
+
+  // Traduzir placeholders com data-i18n-ph
+  document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+    const key = el.dataset.i18nPh;
+    if(t[key] !== undefined) el.placeholder = t[key];
+  });
+
+  // Actualizar botão da navbar
+  document.getElementById('langFlag').textContent    = t.flag;
+  document.getElementById('langCurrent').textContent = t.code;
+
+  // Estado activo no dropdown
+  document.querySelectorAll('.lang-option').forEach((opt,i) => {
+    opt.classList.toggle('active', ['pt','en','es','fr'][i] === lang);
+  });
+
+  document.documentElement.lang = lang;
+  document.getElementById('langSelector').classList.remove('open');
+
+  // ── Reconstruir conteúdo dinâmico no idioma correcto ──
+
+  // 1. Notícias — substituir array e reconstruir grid
+  news = newsData[lang] || newsData.pt;
+  const newsGrid = document.getElementById('newsGrid');
+  if(newsGrid){
+    newsGrid.innerHTML = '';
+    news.forEach((n,i) => {
+      const card = document.createElement('div');
+      card.className = 'news-card reveal visible' + (n.featured?' featured':'') + (i>0?' reveal-d'+(Math.min(i,5)):' ');
+      card.innerHTML = `
+        <div class="news-card-img-wrap">
+          <img class="news-card-img" src="${n.img}" alt="${n.title}" loading="lazy">
+        </div>
+        <div class="news-card-body">
+          <span class="news-card-cat">${n.cat}</span>
+          <div class="news-card-title">${n.title}</div>
+          <p class="news-card-excerpt">${n.excerpt}</p>
+          <div class="news-card-footer">
+            <span>📅 ${n.date}</span>
+            <span class="news-card-read" data-i18n="news.readMore">${t['news.readMore']||'Ler mais →'}</span>
+          </div>
+        </div>`;
+      card.querySelector('.news-card-read').addEventListener('click', () => openNewsModal(i));
+      newsGrid.appendChild(card);
+    });
+  }
+
+  // 2. Depoimentos — substituir array e reconstruir carrossel
+  testimonials = testimonialsData[lang] || testimonialsData.pt;
+  const slider = document.getElementById('testimonialsSlider');
+  if(slider){
+    slider.innerHTML = '';
+    buildTestimonials();
+  }
+
+  // 3. Jogadores — traduzir posições nos cards existentes
+  const posMap = posTranslations[lang] || {};
+  document.querySelectorAll('.athlete-pos').forEach(el => {
+    const ptPos = el.dataset.ptPos;
+    if(ptPos) el.textContent = posMap[ptPos] || ptPos;
+  });
+  document.querySelectorAll('.athlete-pos-badge').forEach(el => {
+    const ptPos = el.dataset.ptPos;
+    if(ptPos){
+      const translated = posMap[ptPos] || ptPos;
+      el.textContent = translated.split(' ')[0];
+    }
+  });
+}
+
+function toggleLang(){
+  document.getElementById('langSelector').classList.toggle('open');
+}
+
+document.addEventListener('click', e => {
+  const sel = document.getElementById('langSelector');
+  if(sel && !sel.contains(e.target)) sel.classList.remove('open');
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+  if(currentLang !== 'pt') setLang(currentLang);
+});
+
+// ── BUILD PARTNERS ──
+(function(){
+  const track = document.getElementById('partnersTrack');
+  const items = [...partners,...partners];
+  items.forEach(p=>{
+    const el=document.createElement('div');
+    el.className='partner-item';el.textContent=p;
+    track.appendChild(el);
+  });
+})();
+
+// ── BUILD ATHLETES ──
+// Só os jogadores com featured:true aparecem na secção "Jogadores em Destaque".
+// Os jogadores do painel "Ver Todos os Jogadores" são geridos de forma independente em bizPlayers.
+(function(){
+  const grid=document.getElementById('athletesGrid');
+  athletes.filter(a=>a.featured===true).forEach(a=>{
+    const card=document.createElement('div');
+    card.className='athlete-card';card.dataset.cat=a.cat;
+    card.innerHTML=`
+      <img class="athlete-card-img" src="${a.img}" alt="${a.name}" loading="lazy">
+      <span class="athlete-pos-badge" data-pt-pos="${a.pos}">${a.pos.split(' ')[0]}</span>
+      <div class="athlete-card-overlay">
+        <div class="athlete-name">${a.name}</div>
+        <div class="athlete-club athlete-pos" data-pt-pos="${a.pos}">${a.pos}</div>
+        <button class="athlete-view-btn" data-i18n="athlete.viewProfile" onclick="openModal(${a.id})">Ver Perfil →</button>
+      </div>`;
+    grid.appendChild(card);
+  });
+})();
+
+// ── FILTERS ──
+document.querySelectorAll('.filter-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const f=btn.dataset.filter;
+    document.querySelectorAll('.athlete-card').forEach(c=>{
+      c.classList.toggle('hidden', f!=='all' && c.dataset.cat!==f);
+    });
+  });
+});
+
+// ── BUILD TESTIMONIALS — carrossel 2 colunas com botões e bolinhas ──
+function buildTestimonials(){
+  const slider = document.getElementById('testimonialsSlider');
+  if (!slider || !testimonials.length) return;
+
+  // Limpar conteúdo anterior (para quando é chamado ao mudar idioma)
+  slider.innerHTML = '';
+  // Remover controlos anteriores se existirem
+  const oldControls = slider.parentElement.querySelector('.testimonials-controls');
+  if(oldControls) oldControls.remove();
+
+  const PER_PAGE = 2;
+  const pages = [];
+  for (let i = 0; i < testimonials.length; i += PER_PAGE)
+    pages.push(testimonials.slice(i, i + PER_PAGE));
+  const total = pages.length;
+
+  // ── Construir track ──
+  const track = document.createElement('div');
+  track.className = 'testimonials-track';
+  pages.forEach(page => {
+    const pg = document.createElement('div');
+    pg.className = 'testimonials-page';
+    pg.innerHTML = page.map(t => `
+      <div class="testimonial-card">
+        <div class="testimonial-stars">${'★'.repeat(t.stars)}</div>
+        <p class="testimonial-text">"${t.text}"</p>
+        <div class="testimonial-author">
+          <img class="testimonial-avatar" src="${t.img}" alt="${t.name}">
+          <div><div class="testimonial-name">${t.name}</div><div class="testimonial-role">${t.role}</div></div>
+        </div>
+      </div>`).join('');
+    track.appendChild(pg);
+  });
+  slider.appendChild(track);
+
+  // ── Construir controlos (IDs únicos para evitar conflito) ──
+  const uid = Date.now(); // ID único para evitar duplicados
+  const controls = document.createElement('div');
+  controls.className = 'testimonials-controls';
+  controls.innerHTML = `
+    <button class="t-nav-btn" id="tPrev_${uid}">&#8592;</button>
+    <div class="t-dots" id="tDots_${uid}"></div>
+    <span class="t-pager" id="tPager_${uid}"></span>
+    <button class="t-nav-btn" id="tNext_${uid}">&#8594;</button>
+  `;
+  slider.parentElement.appendChild(controls);
+
+  const dotsEl  = document.getElementById(`tDots_${uid}`);
+  const pager   = document.getElementById(`tPager_${uid}`);
+  const btnPrev = document.getElementById(`tPrev_${uid}`);
+  const btnNext = document.getElementById(`tNext_${uid}`);
+
+  // Criar dots
+  pages.forEach((_, i) => {
+    const dot = document.createElement('button');
+    dot.className = 'testimonial-dot' + (i === 0 ? ' active' : '');
+    dot.setAttribute('aria-label', 'Página ' + (i + 1));
+    dot.addEventListener('click', () => go(i));
+    dotsEl.appendChild(dot);
+  });
+
+  let cur = 0, autoTimer = null;
+
+  function go(idx){
+    cur = ((idx % total) + total) % total;
+    track.style.transform = `translateX(-${cur * 100}%)`;
+    dotsEl.querySelectorAll('.testimonial-dot').forEach((d, i) =>
+      d.classList.toggle('active', i === cur));
+    pager.textContent = `${cur + 1} / ${total}`;
+    btnPrev.disabled = cur === 0;
+    btnNext.disabled = cur === total - 1;
+    resetAuto();
+  }
+  function resetAuto(){
+    clearTimeout(autoTimer);
+    autoTimer = setTimeout(() => go(cur + 1), 6000);
+  }
+
+  btnPrev.addEventListener('click', () => go(cur - 1));
+  btnNext.addEventListener('click', () => go(cur + 1));
+
+  slider.addEventListener('mouseenter', () => clearTimeout(autoTimer));
+  slider.addEventListener('mouseleave', resetAuto);
+
+  let touchX = 0;
+  slider.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, {passive:true});
+  slider.addEventListener('touchend', e => {
+    const diff = touchX - e.changedTouches[0].clientX;
+    if(Math.abs(diff) > 50) go(diff > 0 ? cur + 1 : cur - 1);
+  }, {passive:true});
+
+  go(0);
+}
+buildTestimonials();
+
+// ── MODAL ──
+let currentAthleteId = null;
+function openModal(id){
+  const a=athletes.find(x=>x.id===id);if(!a)return;
+  currentAthleteId=id;
+  document.getElementById('modalImg').src=a.img;
+  document.getElementById('modalPos').textContent=a.pos;
+  document.getElementById('modalName').textContent=a.name;
+  document.getElementById('modalClub').textContent=a.club+' · Angola';
+  document.getElementById('modalMeta').innerHTML=`
+    <div class="modal-meta-item"><label>Idade</label><span>${a.age} anos</span></div>
+    <div class="modal-meta-item"><label>Altura</label><span>${a.height}</span></div>
+    <div class="modal-meta-item"><label>Nacionalidade</label><span>${a.nat}</span></div>
+    <div class="modal-meta-item"><label>Pé Preferido</label><span>${a.foot}</span></div>`;
+
+  // Estatísticas e atributos removidos do perfil público
+  const attrsEl = document.getElementById('modalAttrs');
+  if(attrsEl) attrsEl.innerHTML = '';
+  const statsEl = document.getElementById('modalStats');
+  if(statsEl) statsEl.innerHTML = '';
+
+  document.getElementById('playerModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+// Controla se o modal foi aberto a partir do painel de gestão
+let modalOpenedFromMgmt = false;
+
+function closeModal(){
+  document.getElementById('playerModal').classList.remove('open');
+  if(modalOpenedFromMgmt){
+    modalOpenedFromMgmt = false;
+    // Restaurar o z-index do painel de gestão para ficar visível
+    document.getElementById('player-mgmt').style.zIndex = '950';
+    // overflow mantém-se hidden (painel de gestão ainda está aberto)
+  } else {
+    document.body.style.overflow = '';
+  }
+}
+document.getElementById('playerModal').addEventListener('click',e=>{if(e.target===e.currentTarget)closeModal()});
+
+// ── EXPRESS INTEREST (modal → contact form pre-fill) ──
+function expressInterest(){
+  const a=athletes.find(x=>x.id===currentAthleteId);if(!a)return;
+  closeModal();
+  setTimeout(()=>{
+    // pre-fill subject
+    const subjectEl=document.getElementById('fsubject');
+    subjectEl.value='Transferência / Negociação';
+    // pre-fill message
+    const msgEl=document.getElementById('fmsg');
+    msgEl.value=`Olá,\n\nTenho interesse no atleta ${a.name} (${a.pos} · ${a.club}).\n\nGostaria de receber mais informações sobre a disponibilidade e condições de transferência.\n\nAguardo o vosso contacto.`;
+    // store athlete in hidden field
+    document.getElementById('fathlete').value=a.name;
+    // show banner
+    const banner=document.getElementById('athlete-interest-banner');
+    const text=document.getElementById('athlete-interest-text');
+    banner.style.display='block';
+    text.textContent=`${a.name} · ${a.pos} · ${a.club}`;
+    // scroll to contacts
+    document.getElementById('contacts').scrollIntoView({behavior:'smooth'});
+    showToast(`Interesse em ${a.name} registado! Formulário pré-preenchido. ⚽`);
+  },500);
+}
+function clearAthleteInterest(){
+  document.getElementById('fathlete').value='';
+  document.getElementById('athlete-interest-banner').style.display='none';
+  document.getElementById('fmsg').value='';
+  document.getElementById('fsubject').value='';
+}
+// also wire up management panel interest button
+function expressInterestById(id){
+  currentAthleteId=id;
+  closeMgmt();
+  expressInterest();
+}
+
+// ── PLAYER MANAGEMENT PANEL ──
+let mgmtViewMode = 'grid';
+
+function openMgmt(){
+  document.getElementById('player-mgmt').classList.add('open');
+  document.body.style.overflow='hidden';
+  renderMgmtGrid();
+}
+function closeMgmt(){
+  document.getElementById('player-mgmt').classList.remove('open');
+  document.body.style.overflow='';
+}
+function setMgmtView(mode){
+  mgmtViewMode = mode;
+  document.getElementById('mgmtViewGrid').classList.toggle('active', mode==='grid');
+  document.getElementById('mgmtViewList').classList.toggle('active', mode==='list');
+  renderMgmtGrid();
+}
+function renderMgmtGrid(){
+  const search=document.getElementById('mgmtSearch').value.toLowerCase();
+  const pos=document.getElementById('mgmtPos').value;
+  const sortKey=document.getElementById('mgmtSort').value;
+  let list=[...athletes];
+  if(pos) list=list.filter(a=>a.cat===pos);
+  if(search) list=list.filter(a=>
+    a.name.toLowerCase().includes(search)||
+    a.club.toLowerCase().includes(search)||
+    a.pos.toLowerCase().includes(search)
+  );
+  const sortMap={name:(a,b)=>a.name.localeCompare(b.name),rating:(a,b)=>b.rating-a.rating,goals:(a,b)=>b.goals-a.goals,age:(a,b)=>a.age-b.age};
+  list.sort(sortMap[sortKey]||sortMap.name);
+  const container=document.getElementById('mgmtGrid');
+  document.getElementById('mgmtCount').textContent=list.length+' jogador'+(list.length!==1?'es':'');
+  if(!list.length){
+    container.innerHTML='<div class="pmgmt-empty" style="grid-column:1/-1">Nenhum jogador encontrado.</div>';
+    return;
+  }
+  if(mgmtViewMode==='grid'){
+    container.className='pmgmt-grid';
+    container.innerHTML=list.map(a=>`
+      <div class="pmgmt-card">
+        <div class="pmgmt-card-photo-wrap">
+          <img class="pmgmt-card-photo" src="${a.img}" alt="${a.name}" loading="lazy">
+          <span class="pmgmt-card-pos">${a.pos.split(' ')[0]}</span>
+          <div class="pmgmt-card-overlay">
+            <div class="pmgmt-card-name">${a.name}</div>
+            <div class="pmgmt-card-club">${a.club}</div>
+          </div>
+        </div>
+        <div class="pmgmt-card-body">
+          <div style="font-family:'Oswald',sans-serif;font-size:.68rem;letter-spacing:.1em;color:var(--grey);margin-bottom:.7rem">${a.nat} · ${a.age} anos · ${a.pos}</div>
+          <div class="pmgmt-card-actions">
+            <button class="pmgmt-btn" onclick="modalOpenedFromMgmt=true;document.getElementById('player-mgmt').style.zIndex='940';openModal(${a.id})">Ver Perfil</button>
+            <button class="pmgmt-btn interest" onclick="expressInterestById(${a.id})">⚡ Interesse</button>
+          </div>
+        </div>
+      </div>`).join('');
+  } else {
+    container.className='';
+    container.innerHTML=`
+      <div class="bp-list">
+        <div class="bp-list-header" style="grid-template-columns:50px 1fr 160px 60px 130px">
+          <div></div><div>Jogador</div><div>Clube</div>
+          <div>Idade</div><div>Ações</div>
+        </div>
+        ${list.map(a=>`
+        <div class="bp-list-row" style="grid-template-columns:50px 1fr 160px 60px 130px" onclick="modalOpenedFromMgmt=true;document.getElementById('player-mgmt').style.zIndex='940';openModal(${a.id})">
+          <img class="bp-list-avatar" src="${a.img}" alt="${a.name}" loading="lazy">
+          <div class="bp-list-info"><div class="name">${a.name}</div><div class="pos">${a.pos}</div></div>
+          <div class="bp-list-clubs">${a.club}</div>
+          <div class="bp-list-stat"><div class="n">${a.age}</div><div class="l">anos</div></div>
+          <div onclick="event.stopPropagation()" style="display:flex;gap:.4rem">
+            <button class="pmgmt-btn" onclick="modalOpenedFromMgmt=true;document.getElementById('player-mgmt').style.zIndex='940';openModal(${a.id})">Perfil</button>
+            <button class="pmgmt-btn interest" onclick="expressInterestById(${a.id})">⚡</button>
+          </div>
+        </div>`).join('')}
+      </div>`;
+  }
+}
+function resetMgmtFilters(){
+  document.getElementById('mgmtSearch').value='';
+  document.getElementById('mgmtPos').value='';
+  document.getElementById('mgmtSort').value='name';
+  renderMgmtGrid();
+}
+
+document.getElementById('mgmtSearch').addEventListener('input',renderMgmtGrid);
+document.getElementById('mgmtPos').addEventListener('change',renderMgmtGrid);
+document.getElementById('mgmtSort').addEventListener('change',renderMgmtGrid);
+
+// ── TEAM PANEL ──
+const teamMembers = [
+  
+  {name:'Shachar Greenberg',role:'Agente FIFA',img:'image/Foto02.jpeg', bio:'Proprietário Agente FIFA Israelita de nacionalidade agente FIFA um portfólio de negócios muito grande, considerado um dos empresários mais influentes de Israel, responsável pelas maiores transferências do mercado de Israel para fora, dono da Multi internacional israelita SG Management é o principal parceiro da agência',hls:['10+ anos em gestão desportiva','Coordenação de 60+ transferências','Fluente em PT, EN e FR']},
+ // {name:'Marta Lopes',role:'Assistente de Direcção',img:'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=500&q=80',bio:'Suporte operacional à direcção da agência. Gere a agenda do CEO, coordena eventos e representa a agência em iniciativas de responsabilidade social no desporto angolano.',hls:['Gestão de agenda executiva','Coordenação de eventos','RSE e comunicação institucional']},
+
+];
+
+function openTeamPanel(){
+  const grid=document.getElementById('teamPanelGrid');
+  grid.innerHTML=teamMembers.map(m=>`
+    <div class="team-card">
+      <div class="team-card-img-wrap">
+        <img class="team-card-img" src="${m.img}" alt="${m.name}" loading="lazy" style="object-position:top">
+      </div>
+      <div class="team-card-body">
+        <div class="team-card-role">${m.role}</div>
+        <div class="team-card-name">${m.name}</div>
+        <p class="team-card-bio">${m.bio}</p>
+        <div class="team-card-hls">${m.hls.map(h=>`<div class="team-card-hl">${h}</div>`).join('')}</div>
+      </div>
+    </div>`).join('');
+  document.getElementById('team-panel').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeTeamPanel(){
+  document.getElementById('team-panel').classList.remove('open');
+  document.body.style.overflow='';
+}
+
+// ── COUNTERS ──
+let countersDone=false;
+function runCounters(){
+  if(countersDone)return;countersDone=true;
+  document.querySelectorAll('[data-target]').forEach(el=>{
+    const target=+el.dataset.target;let cur=0;
+    const step=Math.max(1,Math.floor(target/60));
+    const t=setInterval(()=>{
+      cur=Math.min(cur+step,target);
+      el.textContent=cur+(target>100?'+':'');
+      if(cur>=target)clearInterval(t);
+    },25);
+  });
+}
+
+// ── NAVBAR ──
+window.addEventListener('scroll',()=>{
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>60);
+});
+
+// ── HAMBURGER ──
+const ham=document.getElementById('hamburger');
+const mob=document.getElementById('mobileMenu');
+ham.addEventListener('click',()=>{ham.classList.toggle('open');mob.classList.toggle('open')});
+document.querySelectorAll('.mob-link').forEach(l=>l.addEventListener('click',()=>{ham.classList.remove('open');mob.classList.remove('open')}));
+
+// ── REVEAL ──
+const revObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');revObs.unobserve(e.target)}});
+},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>revObs.observe(el));
+// observe dynamically added news cards
+document.querySelectorAll('#newsGrid .news-card').forEach(el=>revObs.observe(el));
+
+// ── STATS COUNTER TRIGGER ──
+const statsObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)runCounters()})},{threshold:.3});
+const statsEl=document.getElementById('stats');if(statsEl)statsObs.observe(statsEl);
+
+// ── TOAST ──
+// ── MODAL DE CONTACTO ──
+function openContactModal(){
+  document.getElementById('contactModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeContactModal(){
+  document.getElementById('contactModal').classList.remove('open');
+  document.body.style.overflow='';
+}
+document.getElementById('contactModal').addEventListener('click',function(e){
+  if(e.target===this) closeContactModal();
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape') closeContactModal();
+});
+function handleContactModalSubmit(e){
+  e.preventDefault();
+  var name=document.getElementById('cm-fname').value.trim();
+  var email=document.getElementById('cm-femail').value.trim();
+  var subject=document.getElementById('cm-fsubject').value;
+  var msg=document.getElementById('cm-fmsg').value.trim();
+  if(!name||!email||!subject||!msg){showToast('Por favor preencha todos os campos obrigatórios.','error');return;}
+  if(!/\S+@\S+\.\S+/.test(email)){showToast('Email inválido. Verifique o endereço.','error');return;}
+  closeContactModal();
+  e.target.reset();
+  showToast('Mensagem enviada com sucesso! Responderemos em breve. ⚽');
+}
+
+function showToast(msg,type='success'){
+  const c=document.getElementById('toastContainer');
+  const t=document.createElement('div');
+  t.className=`toast ${type}`;
+  t.innerHTML=`<span class="toast-icon">${type==='success'?'✅':'❌'}</span><span class="toast-msg">${msg}</span>`;
+  c.appendChild(t);
+  requestAnimationFrame(()=>{requestAnimationFrame(()=>t.classList.add('show'))});
+  setTimeout(()=>{t.classList.remove('show');setTimeout(()=>t.remove(),400)},4000);
+}
+
+// ── FORM ──
+function handleFormSubmit(e){
+  e.preventDefault();
+  const name=document.getElementById('fname').value.trim();
+  const email=document.getElementById('femail').value.trim();
+  const subject=document.getElementById('fsubject').value;
+  const msg=document.getElementById('fmsg').value.trim();
+  let valid=true;
+  [['fname',name],['femail',email],['fsubject',subject],['fmsg',msg]].forEach(([id,val])=>{
+    const el=document.getElementById(id);
+    if(!val){el.classList.add('error');valid=false}else el.classList.remove('error');
+  });
+  if(!valid){showToast('Por favor preencha todos os campos obrigatórios.','error');return}
+  if(!/\S+@\S+\.\S+/.test(email)){document.getElementById('femail').classList.add('error');showToast('Email inválido.','error');return}
+  showToast('Mensagem enviada com sucesso! Entraremos em contacto brevemente. ⚽');
+  e.target.reset();
+}
+
+// ── HERO CAROUSEL ──
+(function(){
+  const slides   = document.querySelectorAll('.hero-slide');
+  const bgItems  = document.querySelectorAll('.hero-bg-item');
+  const dotsEl   = document.getElementById('heroDots');
+  const counterEl= document.getElementById('heroCounter');
+  const progress = document.getElementById('heroProgress');
+  const total    = slides.length;
+  let current = 0, autoTimer = null;
+
+  // build dots & side ticks
+  slides.forEach((_,i)=>{
+    const d = document.createElement('button');
+    d.className = 'hero-dot'+(i===0?' active':'');
+    d.setAttribute('aria-label','Slide '+(i+1));
+    d.addEventListener('click',()=>goTo(i));
+    dotsEl.appendChild(d);
+
+    const t = document.createElement('div');
+    t.className = 'hero-counter-item'+(i===0?' active':'');
+    t.addEventListener('click',()=>goTo(i));
+    counterEl.appendChild(t);
+  });
+
+  function startProgress(){
+    progress.style.transition = 'none';
+    progress.style.width = '0';
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{
+      progress.style.transition = 'width 7s linear';
+      progress.style.width = '100%';
+    }));
+  }
+
+  function goTo(idx){
+    if(idx === current) return;
+    clearTimeout(autoTimer);
+
+    const prev = current;
+    current = (idx + total) % total;
+
+    // ── BG: swap active on images (crossfade) ──
+    bgItems[prev].classList.remove('active');
+    bgItems[current].classList.add('active');
+
+    // ── CONTENT: mark old slide as leaving, remove after animation ──
+    slides[prev].classList.add('leaving');
+    slides[prev].classList.remove('active');
+    setTimeout(()=> slides[prev].classList.remove('leaving'), 450);
+
+    // ── CONTENT: activate new slide ──
+    slides[current].classList.add('active');
+
+    // ── CONTROLS ──
+    dotsEl.children[prev].classList.remove('active');
+    dotsEl.children[current].classList.add('active');
+    counterEl.children[prev].classList.remove('active');
+    counterEl.children[current].classList.add('active');
+
+    startProgress();
+    autoTimer = setTimeout(()=>goTo(current+1), 7000);
+  }
+
+  document.getElementById('heroNext').addEventListener('click',()=>goTo(current+1));
+  document.getElementById('heroPrev').addEventListener('click',()=>goTo(current-1));
+
+  // keyboard
+  document.addEventListener('keydown',e=>{
+    if(document.activeElement.tagName==='INPUT'||document.activeElement.tagName==='TEXTAREA') return;
+    if(e.key==='ArrowRight') goTo(current+1);
+    if(e.key==='ArrowLeft')  goTo(current-1);
+  });
+
+  // touch swipe
+  let touchX = 0;
+  const heroEl = document.getElementById('hero');
+  heroEl.addEventListener('touchstart',e=>{ touchX=e.touches[0].clientX; },{passive:true});
+  heroEl.addEventListener('touchend',e=>{
+    const diff = touchX - e.changedTouches[0].clientX;
+    if(Math.abs(diff)>50) goTo(diff>0 ? current+1 : current-1);
+  },{passive:true});
+
+  // pause on hover
+  heroEl.addEventListener('mouseenter',()=> clearTimeout(autoTimer));
+  heroEl.addEventListener('mouseleave',()=>{
+    clearTimeout(autoTimer);
+    autoTimer = setTimeout(()=>goTo(current+1), 7000);
+  });
+
+  // kick off
+  startProgress();
+  autoTimer = setTimeout(()=>goTo(1), 7000);
+})();
+
+// ── BUSINESS PROFILE DATA ──
+const bizPlayers = [
+  
+  {id:"b1",name:"Jacques Tuyisenge",pos:"Avançado",cat:"avancado",
+   img:"image/Foto03.jpeg",
+   status:"completed",statusLabel:"Concluído",
+   nat:"Ruanda",fromClub:"Gor Mahia (Quénia)",toClub:"Petro de Luanda",country:"Angola",
+   year:2019,fee:"150.000 USD",contract:"Definitivo",
+   goals:18,assists:5,apps:34,rating:8.1,mins:2890,
+   attrs:[{n:"Finalização",v:91},{n:"Velocidade",v:88},{n:"Posicionamento",v:86},{n:"Drible",v:82},{n:"Força",v:79}],
+   timeline:[
+     {date:"18/07/2019",text:"Transferência de Gor Mahia (Quénia) para Petro de Luanda por 150.000 USD"},
+     {date:"2019/20",text:"Época de estreia: 34 jogos, 18 golos, 5 assistências"},
+     {date:"2020",text:"Renovação de contrato com o Petro de Luanda"}
+   ],
+   gallery:[
+     "image/Foto03.jpeg"
+     /* Adicione mais fotos: "image/foto_jogo.jpeg", "image/foto_treino.jpeg" */
+   ],
+   videos:[
+     {title:"Jacques Tuyisenge — Golos e Melhores Momentos",url:"https://www.youtube.com/results?search_query=Jacques+Tuyisenge",date:"2019/20"},
+     {title:"Petro de Luanda vs Recreativo — Golo de Tuyisenge",url:"https://www.youtube.com/results?search_query=Tuyisenge+Petro+Luanda",date:"2020"}
+   ]},
+  
+   {id:"b2",name:"Sesugh Dennis",pos:"Avançado",cat:"avancado",
+   img:"image/Foto04.jpeg",
+   status:"completed",statusLabel:"Concluído",
+   nat:"Nigéria",fromClub:"Kaduna United",toClub:"Petro de Luanda",country:"Angola",
+   year:2017,fee:"8 Milhões KZ",contract:"Definitivo",
+   goals:12,assists:4,apps:28,rating:7.8,mins:2240,
+   attrs:[{n:"Finalização",v:88},{n:"Velocidade",v:86},{n:"Força",v:85},{n:"Drible",v:80},{n:"Pressing",v:78}],
+   timeline:[{date:"14/08/2017",text:"Transferência de Kaduna United (Nigéria) para Petro de Luanda — 8 Milhões KZ"}]},
+
+  {id:"b3",name:"Isaac Mensah",pos:"Médio",cat:"medio",
+   img:"image/Foto05.jpeg",
+   status:"completed",statusLabel:"Concluído",
+   nat:"Gana",fromClub:"Hearts of Oak",toClub:"Petro de Luanda",country:"Angola",
+   year:2018,fee:"Transferência Livre",contract:"Definitivo",
+   goals:5,assists:9,apps:26,rating:7.6,mins:2080,
+   attrs:[{n:"Passe",v:87},{n:"Visão de Jogo",v:85},{n:"Controlo",v:83},{n:"Pressing",v:80},{n:"Velocidade",v:76}],
+   timeline:[{date:"15/09/2018",text:"Transferência livre de Hearts of Oak (Gana) para Petro de Luanda"}]},
+
+  {id:"b4",name:"Inusah Musah",pos:"Médio",cat:"medio",
+   img:"https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?w=500&q=80&fit=crop&crop=faces,top&sig=biz4",
+   status:"completed",statusLabel:"Concluído",
+   nat:"Gana",fromClub:"Hearts of Oak",toClub:"Petro de Luanda",country:"Angola",
+   year:2018,fee:"Transferência Livre",contract:"Definitivo",
+   goals:4,assists:7,apps:24,rating:7.5,mins:1920,
+   attrs:[{n:"Passe",v:86},{n:"Controlo",v:84},{n:"Pressing",v:82},{n:"Velocidade",v:79},{n:"Liderança",v:77}],
+   timeline:[{date:"15/09/2018",text:"Transferência livre de Hearts of Oak (Gana) para Petro de Luanda"}]},
+
+  {id:"b5",name:"Picas Sengi",pos:"Avançado",cat:"avancado",
+   img:"https://images.unsplash.com/photo-1526232761638-5074489421a4?w=500&q=80&fit=crop&crop=faces,top&sig=biz5",
+   status:"active",statusLabel:"Em Actividade",
+   nat:"Angola",fromClub:"Petro de Luanda (Juniores)",toClub:"Petro de Luanda",country:"Angola",
+   year:2019,fee:"Contrato Profissional",contract:"Promoção Interna",
+   goals:16,assists:6,apps:30,rating:7.9,mins:2480,
+   attrs:[{n:"Finalização",v:87},{n:"Posicionamento",v:85},{n:"Velocidade",v:83},{n:"Drible",v:80},{n:"Cabeceamento",v:78}],
+   timeline:[{date:"2019",text:"Promoção dos juniores para os seniores do Petro de Luanda"}]},
+
+  {id:"b6",name:"Rui Janota",pos:"Médio",cat:"medio",
+   img:"https://images.unsplash.com/photo-1517649763962-0c623066013b?w=500&q=80&fit=crop&crop=faces,top&sig=biz6",
+   status:"completed",statusLabel:"Concluído",
+   nat:"Portugal",fromClub:"Real Massamá",toClub:"Estrela de Maio (Benguela)",country:"Angola",
+   year:2017,fee:"Transferência Livre",contract:"Definitivo",
+   goals:3,assists:8,apps:22,rating:7.4,mins:1760,
+   attrs:[{n:"Passe",v:85},{n:"Visão de Jogo",v:83},{n:"Técnica",v:82},{n:"Pressing",v:78},{n:"Liderança",v:76}],
+   timeline:[{date:"15/08/2017",text:"Transferência livre de Real Massamá (Portugal) para Estrela de Maio, Benguela"}]},
+  
+  {id:"b7",name:"Kingsley Koffi Kissy",pos:"Avançado",cat:"avancado",
+   img:"https://images.unsplash.com/photo-1511886929837-354d827aae26?w=500&q=80&fit=crop&crop=faces,top&sig=biz7",
+   status:"completed",statusLabel:"Concluído",
+   nat:"Gana",fromClub:"Hearts of Oak",toClub:"Desportivo da Huíla",country:"Angola",
+   year:2017,fee:"Transferência Livre",contract:"Definitivo",
+   goals:10,assists:3,apps:25,rating:7.6,mins:2000,
+   attrs:[{n:"Finalização",v:86},{n:"Velocidade",v:85},{n:"Drible",v:83},{n:"Posicionamento",v:80},{n:"Força",v:78}],
+   timeline:[{date:"13/08/2017",text:"Transferência livre de Hearts of Oak (Gana) para Desportivo da Huíla"}]},
+
+  {id:"b8",name:"Frederick Boateng",pos:"Avançado",cat:"avancado",
+   img:"https://images.unsplash.com/photo-1612872087959-10b9c0c1b7f3?w=500&q=80&fit=crop&crop=faces,top&sig=biz8",
+   status:"completed",statusLabel:"Concluído",
+   nat:"Gana",fromClub:"Asante Kotoko",toClub:"Desportivo da Huíla",country:"Angola",
+   year:2019,fee:"Transferência Livre",contract:"Definitivo",
+   goals:13,assists:4,apps:27,rating:7.7,mins:2160,
+   attrs:[{n:"Finalização",v:88},{n:"Força",v:86},{n:"Posicionamento",v:84},{n:"Cabeceamento",v:82},{n:"Velocidade",v:79}],
+   timeline:[{date:"13/08/2019",text:"Transferência livre de Asante Kotoko (Gana) para Desportivo da Huíla"}]},
+
+  {id:"b9",name:"Dolly Menga",pos:"Avançado",cat:"avancado",
+   img:"https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=500&q=80&fit=crop&crop=faces,top&sig=biz9",
+   status:"completed",statusLabel:"Concluído",
+   nat:"Bélgica/Angola",fromClub:"Livingston FC (Escócia)",toClub:"Petro de Luanda",country:"Angola",
+   year:2020,fee:"Empréstimo 40.000 USD",contract:"Empréstimo 2 anos",
+   goals:20,assists:7,apps:38,rating:8.3,mins:3220,
+   attrs:[{n:"Finalização",v:91},{n:"Força",v:89},{n:"Cabeceamento",v:87},{n:"Posicionamento",v:85},{n:"Velocidade",v:80}],
+   timeline:[{date:"31/01/2020",text:"Empréstimo de 2 anos de Livingston FC (Escócia) para Petro de Luanda — 40.000 USD"}]},
+  
+  {id:"b10",name:"Buba Jammeh",pos:"Médio",cat:"medio",
+   img:"https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=500&q=80&fit=crop&crop=faces,top&sig=biz10",
+   status:"completed",statusLabel:"Concluído",
+   nat:"Gâmbia",fromClub:"Interclube",toClub:"Estrela da Amadora (Portugal)",country:"Portugal",
+   year:2023,fee:"125.000 USD",contract:"Definitivo",
+   goals:8,assists:11,apps:32,rating:8.0,mins:2700,
+   attrs:[{n:"Passe",v:89},{n:"Visão de Jogo",v:87},{n:"Controlo",v:85},{n:"Pressing",v:82},{n:"Liderança",v:80}],
+   timeline:[{date:"03/08/2022",text:"BK Milan → Interclube: 45 Milhões KZ / 75% passe"},{date:"14/05/2023",text:"Interclube → Estrela da Amadora (Portugal): 125.000 USD"}]},
+
+  {id:"b11",name:"Modou Lamin Marong",pos:"Médio",cat:"medio",
+   img:"https://images.unsplash.com/photo-1575361204480-aadea25e6e68?w=500&q=80&fit=crop&crop=faces,top&sig=biz11",
+   status:"loan",statusLabel:"Cedência",
+   nat:"Gâmbia",fromClub:"Steve Biko",toClub:"Interclube",country:"Angola",
+   year:2022,fee:"Empréstimo c/ opção",contract:"Cedência",
+   goals:5,assists:7,apps:24,rating:7.7,mins:1920,
+   attrs:[{n:"Passe",v:86},{n:"Controlo",v:84},{n:"Pressing",v:82},{n:"Velocidade",v:80},{n:"Visão de Jogo",v:83}],
+   timeline:[{date:"04/08/2022",text:"Empréstimo com opção de compra de Steve Biko para Interclube"}]},
+
+  {id:"b12",name:"Mimitcha",pos:"Médio",cat:"medio",
+   img:"https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?w=500&q=80&fit=crop&crop=faces,top&sig=biz12",
+   status:"completed",statusLabel:"Concluído",
+   nat:"Cabo Verde",fromClub:"Mindelense",toClub:"Desportivo da Huíla",country:"Angola",
+   year:2022,fee:"15 Milhões KZ",contract:"Definitivo",
+   goals:6,assists:8,apps:26,rating:7.8,mins:2080,
+   attrs:[{n:"Criatividade",v:88},{n:"Passe",v:86},{n:"Drible",v:84},{n:"Técnica",v:82},{n:"Pressing",v:78}],
+   timeline:[{date:"09/08/2022",text:"Transferência de Mindelense (Cabo Verde) para Desportivo da Huíla — 15 Milhões KZ"}]},
+  
+  {id:"b13",name:"João Mucuia",pos:"Avançado",cat:"avancado",
+   img:"https://images.unsplash.com/photo-1526232761638-5074489421a4?w=500&q=80&fit=crop&crop=faces,top&sig=biz13",
+   status:"active",statusLabel:"Em Actividade",
+   nat:"Angola",fromClub:"Desportivo da Huíla",toClub:"FC Serpa (Portugal)",country:"Portugal",
+   year:2023,fee:"Transferência Livre",contract:"Definitivo",
+   goals:9,assists:3,apps:25,rating:7.7,mins:2000,
+   attrs:[{n:"Finalização",v:86},{n:"Velocidade",v:84},{n:"Posicionamento",v:82},{n:"Drible",v:79},{n:"Força",v:78}],
+   timeline:[{date:"09/08/2023",text:"Transferência livre de Desportivo da Huíla para FC Serpa — Portugal"}]},
+  
+   {id:"b14",name:"Mamadou Sadio",pos:"Defesa Central",cat:"defesa",
+   img:"https://images.unsplash.com/photo-1517649763962-0c623066013b?w=500&q=80&fit=crop&crop=faces,top&sig=biz14",
+   status:"active",statusLabel:"Em Actividade",
+   nat:"Senegal",fromClub:"Desportivo da Huíla",toClub:"Sagrada Esperança",country:"Angola",
+   year:2023,fee:"Empréstimo 1 ano",contract:"Cedência 1 ano",
+   goals:2,assists:1,apps:28,rating:7.8,mins:2350,
+   attrs:[{n:"Marcação",v:89},{n:"Jogo Aéreo",v:91},{n:"Leitura",v:86},{n:"Força",v:88},{n:"Saída a Jogar",v:78}],
+   timeline:[{date:"07/08/2023",text:"Empréstimo de 1 ano de Desportivo da Huíla para Sagrada Esperança"},{date:"2025",text:"Agenciado — Jaraf (Senegal), Contrato 2 anos"}]},
+  
+   {id:"b15",name:"Ismaila Gibba",pos:"Defesa",cat:"defesa",
+   img:"https://images.unsplash.com/photo-1511886929837-354d827aae26?w=500&q=80&fit=crop&crop=faces,top&sig=biz15",
+   status:"active",statusLabel:"Em Actividade",
+   nat:"Gâmbia",fromClub:"Brikama United",toClub:"Luanda City",country:"Angola",
+   year:2024,fee:"7.000 USD / 65% passe",contract:"Definitivo",
+   goals:1,assists:2,apps:20,rating:7.5,mins:1600,
+   attrs:[{n:"Marcação",v:85},{n:"Velocidade",v:83},{n:"Leitura",v:81},{n:"Força",v:84},{n:"Jogo Aéreo",v:80}],
+   timeline:[{date:"13/07/2024",text:"Transferência de Brikama United (Gâmbia) para Luanda City — 7.000 USD / 65% passe"}]},
+  
+   {id:"b16",name:"Alex Ndoye",pos:"Defesa Central",cat:"defesa",
+   img:"https://images.unsplash.com/photo-1612872087959-10b9c0c1b7f3?w=500&q=80&fit=crop&crop=faces,top&sig=biz16",
+   status:"active",statusLabel:"Em Actividade",
+   nat:"Gâmbia",fromClub:"TMT Academy",toClub:"Luanda City",country:"Angola",
+   year:2024,fee:"15.000 USD / 75% passe",contract:"Definitivo",
+   goals:1,assists:3,apps:18,rating:7.6,mins:1440,
+   attrs:[{n:"Marcação",v:86},{n:"Jogo Aéreo",v:84},{n:"Velocidade",v:82},{n:"Leitura",v:80},{n:"Força",v:85}],
+   timeline:[{date:"13/08/2024",text:"Transferência de TMT Academy (Gâmbia) para Luanda City — 15.000 USD / 75% passe"}]},
+  
+   {id:"b17",name:"Ebrima Jaiteh",pos:"Avançado",cat:"avancado",
+   img:"https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=500&q=80&fit=crop&crop=faces,top&sig=biz17",
+   status:"loan",statusLabel:"Cedência",
+   nat:"Gâmbia",fromClub:"TMT Academy",toClub:"Luanda City",country:"Angola",
+   year:2024,fee:"Empréstimo c/ opção",contract:"Cedência",
+   goals:7,assists:3,apps:19,rating:7.6,mins:1520,
+   attrs:[{n:"Finalização",v:86},{n:"Velocidade",v:88},{n:"Drible",v:84},{n:"Posicionamento",v:81},{n:"Força",v:79}],
+   timeline:[{date:"10/08/2024",text:"Empréstimo com opção de compra de TMT Academy (Gâmbia) para Luanda City"}]},
+  
+   {id:"b18",name:"Alieu Jammeh",pos:"Defesa",cat:"defesa",
+   img:"https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=500&q=80&fit=crop&crop=faces,top&sig=biz18",
+   status:"loan",statusLabel:"Cedência",
+   nat:"Gâmbia",fromClub:"Falcons FC",toClub:"Luanda City",country:"Angola",
+   year:2024,fee:"Empréstimo c/ opção",contract:"Cedência",
+   goals:0,assists:2,apps:16,rating:7.4,mins:1280,
+   attrs:[{n:"Marcação",v:84},{n:"Força",v:83},{n:"Leitura",v:81},{n:"Jogo Aéreo",v:82},{n:"Velocidade",v:79}],
+   timeline:[{date:"13/08/2024",text:"Empréstimo com opção de compra de Falcons FC (Gâmbia) para Luanda City"}]},
+  
+   {id:"b19",name:"Mamadu Sané",pos:"Ponta de Lança",cat:"avancado",
+   img:"https://images.unsplash.com/photo-1575361204480-aadea25e6e68?w=500&q=80&fit=crop&crop=faces,top&sig=biz19",
+   status:"active",statusLabel:"Em Actividade",
+   nat:"Guiné-Bissau",fromClub:"Sporting de Bissau",toClub:"Desportivo da Huíla",country:"Angola",
+   year:2024,fee:"20 Milhões KZ / 75% passe",contract:"Definitivo",
+   goals:14,assists:4,apps:28,rating:8.0,mins:2240,
+   attrs:[{n:"Finalização",v:90},{n:"Posicionamento",v:88},{n:"Cabeceamento",v:85},{n:"Velocidade",v:80},{n:"Força",v:84}],
+   timeline:[{date:"12/11/2024",text:"Sporting de Bissau → Desportivo da Huíla: 20 Milhões KZ / 75% passe"},{date:"2025",text:"Agenciado — Contrato 2 anos"}]},
+  
+   {id:"b20",name:"Adulai Jalo",pos:"Ponta de Lança",cat:"avancado",
+   img:"https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?w=500&q=80&fit=crop&crop=faces,top&sig=biz20",
+   status:"active",statusLabel:"Em Actividade",
+   nat:"Guiné-Bissau",fromClub:"Royan Sports Club (Ruanda)",toClub:"Desportivo da Huíla",country:"Angola",
+   year:2025,fee:"Transferência Livre",contract:"Definitivo",
+   goals:11,assists:3,apps:22,rating:7.8,mins:1760,
+   attrs:[{n:"Finalização",v:88},{n:"Velocidade",v:87},{n:"Posicionamento",v:84},{n:"Força",v:80},{n:"Drible",v:78}],
+   timeline:[{date:"13/07/2025",text:"Transferência livre de Royan Sports Club (Ruanda) para Desportivo da Huíla"}]},
+  
+   {id:"b21",name:"José Jo",pos:"Extremo / Lateral",cat:"avancado",
+   img:"https://images.unsplash.com/photo-1526232761638-5074489421a4?w=500&q=80&fit=crop&crop=faces,top&sig=biz21",
+   status:"active",statusLabel:"Em Actividade",
+   nat:"Guiné-Bissau",fromClub:"Sport Bissau e Benfica",toClub:"Desportivo da Huíla",country:"Angola",
+   year:2025,fee:"75% passe",contract:"Definitivo",
+   goals:8,assists:9,apps:25,rating:7.9,mins:2000,
+   attrs:[{n:"Drible",v:91},{n:"Velocidade",v:89},{n:"Cruzamento",v:85},{n:"Finalização",v:79},{n:"Pressing",v:82}],
+   timeline:[{date:"17/07/2025",text:"Sport Bissau e Benfica → Desportivo da Huíla — 75% passe"}]},
+  
+   {id:"b22",name:"Zidane Na Fafe",pos:"Médio Ofensivo",cat:"medio",
+   img:"https://images.unsplash.com/photo-1517649763962-0c623066013b?w=500&q=80&fit=crop&crop=faces,top&sig=biz22",
+   status:"active",statusLabel:"Em Actividade",
+   nat:"Guiné-Bissau",fromClub:"Sport Bissau e Benfica",toClub:"FC Luanda",country:"Angola",
+   year:2025,fee:"100% direitos",contract:"Definitivo",
+   goals:6,assists:10,apps:24,rating:7.9,mins:1920,
+   attrs:[{n:"Criatividade",v:90},{n:"Passe",v:88},{n:"Drible",v:85},{n:"Finalização",v:76},{n:"Visão de Jogo",v:87}],
+   timeline:[{date:"12/09/2025",text:"Sport Bissau e Benfica → FC Luanda — 100% direitos"}]},
+ 
+   {id:"b23",name:"Edmundo Monteiro",pos:"Ponta de Lança",cat:"avancado",
+   img:"https://images.unsplash.com/photo-1511886929837-354d827aae26?w=500&q=80&fit=crop&crop=faces,top&sig=biz23",
+   status:"active",statusLabel:"Em Actividade",
+   nat:"Guiné-Bissau",fromClub:"Sport Bissau e Benfica",toClub:"FC Luanda",country:"Angola",
+   year:2025,fee:"100% direitos",contract:"Definitivo",
+   goals:10,assists:2,apps:20,rating:7.7,mins:1600,
+   attrs:[{n:"Finalização",v:87},{n:"Posicionamento",v:85},{n:"Cabeceamento",v:82},{n:"Velocidade",v:83},{n:"Força",v:80}],
+   timeline:[{date:"27/09/2025",text:"Sport Bissau e Benfica → FC Luanda — 100% direitos"}]},
+  
+   {id:"b24",name:"Alieu Barry",pos:"Defesa",cat:"defesa",
+   img:"https://images.unsplash.com/photo-1612872087959-10b9c0c1b7f3?w=500&q=80&fit=crop&crop=faces,top&sig=biz24",
+   status:"loan",statusLabel:"Cedência",
+   nat:"Gâmbia",fromClub:"Fortune FC",toClub:"Desportivo da Huíla",country:"Angola",
+   year:2023,fee:"Empréstimo c/ opção",contract:"Cedência",
+   goals:1,assists:1,apps:22,rating:7.5,mins:1760,
+   attrs:[{n:"Marcação",v:85},{n:"Força",v:84},{n:"Leitura",v:82},{n:"Jogo Aéreo",v:83},{n:"Velocidade",v:80}],
+   timeline:[{date:"15/07/2023",text:"Empréstimo com opção de compra de Fortune FC (Gâmbia) para Desportivo da Huíla"}]},
+  
+   {id:"b25",name:"Juni",pos:"Extremo",cat:"avancado",
+   img:"https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?w=500&q=80&fit=crop&crop=faces,top&sig=biz25",
+   status:"active",statusLabel:"Em Actividade",
+   nat:"Angola",fromClub:"Projecto Brincando com a Bola",toClub:"Desportivo da Huíla",country:"Angola",
+   year:2025,fee:"2 Milhões KZ / 70% direitos",contract:"2 anos",
+   goals:9,assists:6,apps:22,rating:7.8,mins:1760,
+   attrs:[{n:"Velocidade",v:91},{n:"Drible",v:88},{n:"Finalização",v:82},{n:"Cruzamento",v:79},{n:"Pressing",v:80}],
+   timeline:[{date:"08/09/2025",text:"Projecto Brincando com a Bola → Desportivo da Huíla — 2 Milhões KZ / 70% direitos"}]},
+];
+
+// ── BUSINESS PROFILE PANEL ──
+let bpViewMode = 'grid';
+let bpCurrentPlayer = null;
+
+function openBusinessProfile(){
+  document.getElementById('biz-profile').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  renderBpSummary();
+  renderBpContainer();
+}
+function closeBusinessProfile(){
+  document.getElementById('biz-profile').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function setBpView(mode){
+  bpViewMode = mode;
+  document.getElementById('bpViewGrid').classList.toggle('active', mode==='grid');
+  document.getElementById('bpViewList').classList.toggle('active', mode==='list');
+  renderBpContainer();
+}
+function renderBpSummary(){
+  const total = bizPlayers.length;
+  const active = bizPlayers.filter(p=>p.status==='active').length;
+  const countries = [...new Set(bizPlayers.map(p=>p.country))].length;
+  const totalFees = bizPlayers.filter(p=>p.fee.includes('€')).length;
+  document.getElementById('bpSummary').innerHTML = `
+    <div class="bp-sum-item"><div class="bp-sum-num">${total}</div><div class="bp-sum-lbl">Total de Jogadores</div></div>
+    <div class="bp-sum-item"><div class="bp-sum-num">${active}</div><div class="bp-sum-lbl">Em Actividade</div></div>
+    <div class="bp-sum-item"><div class="bp-sum-num">${bizPlayers.filter(p=>p.status==='completed').length}</div><div class="bp-sum-lbl">Concluídos</div></div>
+    <div class="bp-sum-item"><div class="bp-sum-num">${bizPlayers.filter(p=>p.status==='loan').length}</div><div class="bp-sum-lbl">Cedências</div></div>
+    <div class="bp-sum-item"><div class="bp-sum-num">${countries}</div><div class="bp-sum-lbl">Países</div></div>
+    <div class="bp-sum-item"><div class="bp-sum-num">${totalFees}</div><div class="bp-sum-lbl">Com Valor de Mercado</div></div>`;
+}
+function renderBpContainer(){
+  const search = document.getElementById('bpSearch').value.toLowerCase();
+  const pos    = document.getElementById('bpPos').value;
+  const status = document.getElementById('bpStatus').value;
+  const sort   = document.getElementById('bpSort').value;
+  let list = [...bizPlayers];
+  if(pos)    list = list.filter(p=>p.cat===pos);
+  if(status) list = list.filter(p=>p.status===status);
+  if(search) list = list.filter(p=>
+    p.name.toLowerCase().includes(search) ||
+    p.fromClub.toLowerCase().includes(search) ||
+    p.toClub.toLowerCase().includes(search) ||
+    p.country.toLowerCase().includes(search)
+  );
+  const sortMap = {
+    year:(a,b)=>b.year-a.year,
+    name:(a,b)=>a.name.localeCompare(b.name),
+    fee:(a,b)=>{
+      const va=parseFloat(a.fee.replace(/[^0-9.]/g,''))||0;
+      const vb=parseFloat(b.fee.replace(/[^0-9.]/g,''))||0;
+      return vb-va;
+    },
+    rating:(a,b)=>b.rating-a.rating
+  };
+  list.sort(sortMap[sort]||sortMap.year);
+  document.getElementById('bpCount').textContent = list.length + ' jogador' + (list.length!==1?'es':'');
+  const container = document.getElementById('bpContainer');
+  if(!list.length){
+    container.innerHTML = '<div class="bp-empty">Nenhum jogador encontrado.</div>';
+    return;
+  }
+  if(bpViewMode === 'grid'){
+    container.innerHTML = `<div class="bp-grid">${list.map(p=>renderBpCard(p)).join('')}</div>`;
+  } else {
+    container.innerHTML = `
+      <div class="bp-list">
+        <div class="bp-list-header">
+          <div></div><div>Jogador</div><div>Transferência</div>
+          <div>Golos</div><div>Assist.</div><div>Jogos</div><div>Rating</div><div>Estado</div>
+        </div>
+        ${list.map(p=>renderBpRow(p)).join('')}
+      </div>`;
+  }
+
+}
+function statusBadge(p){
+  return `<span class="bp-card-status ${p.status}">${p.status==='active'?'● ':p.status==='loan'?'⟳ ':'✓ '}${p.statusLabel}</span>`;
+}
+function renderBpCard(p){
+  return `
+    <div class="bp-card" onclick="openBpDetail('${p.id}')">
+      <div class="bp-card-top">
+        <img class="bp-card-photo" src="${p.img}" alt="${p.name}" loading="lazy">
+        <div class="bp-card-hero">
+          ${statusBadge(p)}
+          <div class="bp-card-name">${p.name}</div>
+          <div class="bp-card-pos">${p.pos}</div>
+          <div class="bp-card-transfer">
+            <strong>${p.fromClub}</strong><br>
+            ↓ ${p.toClub}<br>
+            <span>${p.country} · ${p.year} · ${p.fee}</span>
+          </div>
+        </div>
+      </div>
+    </div>`;
+}
+function renderBpRow(p){
+  return `
+    <div class="bp-list-row" onclick="openBpDetail('${p.id}')">
+      <img class="bp-list-avatar" src="${p.img}" alt="${p.name}" loading="lazy">
+      <div class="bp-list-info">
+        <div class="name">${p.name}</div>
+        <div class="pos">${p.pos}</div>
+      </div>
+      <div class="bp-list-clubs">
+        <strong>${p.toClub}</strong><br>${p.country} · ${p.year}
+      </div>
+      ${statusBadge(p)}
+    </div>`;
+}
+
+// detail modal
+// ── BP DETAIL — tabs ──────────────────────────────
+function switchBpTab(tab){
+  document.querySelectorAll('.bp-tab').forEach((t,i)=>
+    t.classList.toggle('active',['perfil','stats','historial','galeria','videos'][i]===tab));
+  document.querySelectorAll('.bp-tab-content').forEach(c=>c.classList.remove('active'));
+  document.getElementById('bpTab-'+tab).classList.add('active');
+  if(tab==='perfil') setTimeout(()=>document.querySelectorAll('.bp-attr-fill').forEach(el=>{el.style.width=el.dataset.v+'%'}),100);
+}
+
+function openBpDetail(id){
+  const p = bizPlayers.find(x=>x.id===id);
+  if(!p) return;
+  bpCurrentPlayer = p;
+
+  // ── Banner ──
+  document.getElementById('bpDetailImg').src = p.img;
+  document.getElementById('bpDetailStatusRow').innerHTML = statusBadge(p)+
+    `<span style="font-family:'Oswald',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grey)">${p.country} · ${p.year}</span>`;
+  document.getElementById('bpDetailName').textContent = p.name;
+  document.getElementById('bpDetailPos').textContent  = p.pos;
+  document.getElementById('bpDetailTransfer').innerHTML = `
+    <div class="lbl">Transferência</div>
+    <div class="val">
+      <strong>${p.fromClub}</strong> → <strong>${p.toClub}</strong><br>
+      Valor: <strong style="color:var(--orange)">${p.fee}</strong> &nbsp;·&nbsp; Contrato: <strong>${p.contract}</strong>
+    </div>`;
+
+  // ── Tab: PERFIL — atributos ──
+  document.getElementById('bpDetailAttrs').innerHTML = (p.attrs||[]).map(at=>`
+    <div class="bp-attr-row" style="margin-bottom:.8rem">
+      <div class="bp-attr-label">${at.n}</div>
+      <div class="bp-attr-track">
+        <div class="bp-attr-fill" data-v="${at.v}" style="width:0%"></div>
+      </div>
+      <div class="bp-attr-val">${at.v}</div>
+    </div>`).join('');
+
+  // ── Tab: ESTATÍSTICAS ──
+  document.getElementById('bpDetailStats').innerHTML = `
+    <div class="bp-stat-box"><div class="num">${p.goals??'—'}</div><div class="lbl">Golos</div></div>
+    <div class="bp-stat-box"><div class="num">${p.assists??'—'}</div><div class="lbl">Assistências</div></div>
+    <div class="bp-stat-box"><div class="num">${p.apps??'—'}</div><div class="lbl">Jogos</div></div>
+    <div class="bp-stat-box"><div class="num">${p.rating??'—'}</div><div class="lbl">Rating Médio</div></div>
+    <div class="bp-stat-box"><div class="num">${p.mins??'—'}</div><div class="lbl">Minutos</div></div>
+    <div class="bp-stat-box"><div class="num">${p.year}</div><div class="lbl">Época</div></div>
+    <div class="bp-stat-box"><div class="num">${p.nat}</div><div class="lbl">Nacionalidade</div></div>
+    <div class="bp-stat-box"><div class="num">${p.contract||'—'}</div><div class="lbl">Tipo Contrato</div></div>`;
+
+  document.getElementById('bpDetailSeasonStats').innerHTML = `
+    <div style="overflow-x:auto">
+      <table style="width:100%;border-collapse:collapse;font-size:.8rem">
+        <thead>
+          <tr style="border-bottom:1px solid var(--border)">
+            ${['Época','Clube','J','G','A','Min','Rating'].map(h=>
+              `<th style="padding:.6rem .8rem;text-align:left;font-family:'Oswald',sans-serif;font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;color:var(--orange)">${h}</th>`).join('')}
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid rgba(255,255,255,.05)">
+            ${[p.year+'/'+String(p.year+1).slice(-2),p.toClub,p.apps,p.goals,p.assists,p.mins,p.rating].map(v=>
+              `<td style="padding:.7rem .8rem;color:rgba(245,245,245,.75)">${v}</td>`).join('')}
+          </tr>
+        </tbody>
+      </table>
+    </div>`;
+
+  // ── Tab: HISTORIAL ──
+  document.getElementById('bpDetailTimeline').innerHTML = (p.timeline||[]).map(t=>`
+    <div class="bp-timeline-item">
+      <div class="bp-timeline-dot"></div>
+      <div class="bp-timeline-date">${t.date}</div>
+      <div class="bp-timeline-text">${t.text}</div>
+    </div>`).join('');
+
+  // ── Tab: GALERIA ──
+  const gallery = p.gallery || [];
+  document.getElementById('bpDetailGallery').innerHTML = gallery.length
+    ? gallery.map(src=>`
+        <div class="bp-gallery-item" onclick="openLightbox('${src}')">
+          <img src="${src}" alt="${p.name}" loading="lazy">
+        </div>`).join('')
+    : `<div class="bp-gallery-empty">📷 Sem fotografias disponíveis.<br>
+        Adicione imagens no campo <code>gallery:[]</code> do jogador em <strong>bizPlayers</strong>.</div>`;
+
+  // ── Tab: VÍDEOS ──
+  const videos = p.videos || [];
+  document.getElementById('bpDetailVideos').innerHTML = videos.length
+    ? videos.map(v=>`
+        <a class="bp-video-link" href="${v.url}" target="_blank" rel="noopener">
+          <div class="bp-video-icon">▶</div>
+          <div class="bp-video-info">
+            <div class="title">${v.title}</div>
+            <div class="meta">YouTube · ${v.date||''}</div>
+          </div>
+        </a>`).join('')
+    : `<div class="bp-video-empty">▶ Sem vídeos disponíveis.<br>
+        Adicione links no campo <code>videos:[{title,url,date}]</code> do jogador em <strong>bizPlayers</strong>.</div>`;
+
+  // ── Botão contacto ──
+  document.getElementById('bpDetailContactBtn').onclick = ()=>{
+    closeBpDetail(); closeBusinessProfile();
+    currentAthleteId = null;
+    setTimeout(()=>{
+      document.getElementById('fsubject').value = 'Transferência / Negociação';
+      document.getElementById('fmsg').value = `Olá,\n\nTenho interesse no jogador ${p.name} (${p.pos}).\nTransferência: ${p.fromClub} → ${p.toClub} (${p.year}).\n\nAguardo contacto.`;
+      document.getElementById('fathlete').value = p.name;
+      const banner = document.getElementById('athlete-interest-banner');
+      banner.style.display='block';
+      document.getElementById('athlete-interest-text').textContent=`${p.name} · ${p.pos} · Perfil de Negócio`;
+      document.getElementById('contacts').scrollIntoView({behavior:'smooth'});
+      showToast(`Interesse em ${p.name} registado! ⚽`);
+    },400);
+  };
+
+  // Abrir no tab Perfil
+  switchBpTab('perfil');
+  document.getElementById('bpDetailOverlay').classList.add('open');
+  setTimeout(()=>document.querySelectorAll('.bp-attr-fill').forEach(el=>{el.style.width=el.dataset.v+'%'}),350);
+}
+
+function closeBpDetail(){
+  document.getElementById('bpDetailOverlay').classList.remove('open');
+}
+document.getElementById('bpDetailOverlay').addEventListener('click',e=>{ if(e.target===e.currentTarget) closeBpDetail(); });
+
+// ── LIGHTBOX ──
+function openLightbox(src){
+  document.getElementById('bpLightboxImg').src = src;
+  document.getElementById('bpLightbox').classList.add('open');
+}
+function closeLightbox(){
+  document.getElementById('bpLightbox').classList.remove('open');
+}
+
+// ── RESET BUSINESS PROFILE FILTERS ──
+function resetBpFilters(){
+  document.getElementById('bpSearch').value='';
+  document.getElementById('bpPos').value='';
+  document.getElementById('bpStatus').value='';
+  document.getElementById('bpSort').value='year';
+  renderBpContainer();
+}
+
+// live filter events
+document.getElementById('bpSearch').addEventListener('input', renderBpContainer);
+document.getElementById('bpPos').addEventListener('change', renderBpContainer);
+document.getElementById('bpStatus').addEventListener('change', renderBpContainer);
+document.getElementById('bpSort').addEventListener('change', renderBpContainer);
+
+// ── ALL NEWS PANEL ──
+function openAllNews(){
+  document.getElementById('all-news-panel').classList.add('open');
+  document.body.style.overflow='hidden';
+  renderAnpGrid();
+}
+function closeAllNews(){
+  document.getElementById('all-news-panel').classList.remove('open');
+  document.body.style.overflow='';
+}
+function renderAnpGrid(){
+  const search = document.getElementById('anpSearch').value.toLowerCase();
+  const cat    = document.getElementById('anpCat').value;
+  const sort   = document.getElementById('anpSort').value;
+  let list = [...news];
+  if(cat)    list = list.filter(n=>n.cat===cat);
+  if(search) list = list.filter(n=>
+    n.title.toLowerCase().includes(search) ||
+    n.excerpt.toLowerCase().includes(search) ||
+    n.cat.toLowerCase().includes(search)
+  );
+  if(sort==='titulo') list.sort((a,b)=>a.title.localeCompare(b.title));
+  document.getElementById('anpCount').textContent = list.length + ' notícia' + (list.length!==1?'s':'');
+  const grid = document.getElementById('anpGrid');
+  if(!list.length){
+    grid.innerHTML='<div class="anp-empty">Nenhuma notícia encontrada.</div>';
+    return;
+  }
+  grid.innerHTML = list.map((n,i)=>{
+    const idx = news.indexOf(n);
+    return `
+    <div class="anp-card">
+      <div class="anp-card-img-wrap">
+        <img class="anp-card-img" src="${n.img}" alt="${n.title}" loading="lazy">
+      </div>
+      <div class="anp-card-body">
+        <span class="anp-card-cat">${n.cat}</span>
+        <div class="anp-card-title">${n.title}</div>
+        <p class="anp-card-excerpt">${n.excerpt}</p>
+        <div class="anp-card-footer">
+          <span>📅 ${n.date}</span>
+          <span class="anp-card-read" onclick="openAllNewsArticle(${idx})">Ler mais →</span>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+}
+function openAllNewsArticle(idx){
+  closeAllNews();
+  setTimeout(()=>openNewsModal(idx), 200);
+}
+function resetAnpFilters(){
+  document.getElementById('anpSearch').value='';
+  document.getElementById('anpCat').value='';
+  document.getElementById('anpSort').value='recente';
+  renderAnpGrid();
+}
+document.getElementById('anpSearch').addEventListener('input', renderAnpGrid);
+document.getElementById('anpCat').addEventListener('change', renderAnpGrid);
+document.getElementById('anpSort').addEventListener('change', renderAnpGrid);
+
+window.addEventListener('resize',()=>goSlide(currentSlide));
+
+</script>
+
+</body>
+</html>
